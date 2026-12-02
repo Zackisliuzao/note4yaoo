@@ -32,6 +32,7 @@ modified: 2026-06-19T06:15:35.007Z
 
 - mjj-options
   - 偏线路? 偏性能?
+  - 地区: 美西, 美东, 欧盟, 英国, 新加坡, 日本, 韩国
   - ip能访问、 未送中, 打开google访问的不是 google.com.hk
   - 线路鸡: dmit, bandwagon, vmiss, 白丝云cloudsilk, 咸鱼云, 4837, 9929, 三网各自优化
   - 建站鸡: netcup, oracle, ccs, racknerd, cloudcone, hostdzire
@@ -41,6 +42,8 @@ modified: 2026-06-19T06:15:35.007Z
   - 落地鸡: lightlayer, legendvps, bagevm, panstar, zouter, wawo, vp.s
     - bagevm的de
   - 大盘鸡: 大文件存储, 小文件存储
+  - 抗投诉(仅部分地区): buyvm瑞士(原卢森堡), alexhost/avahosting(摩尔多瓦)
+    - 多媒体/pt, 邮件, git
 
 - vps-vpn/落地
   - 可考虑 普通线路 + 优质落地 的组合， 就是要折腾下
@@ -2238,9 +2241,11 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 - tips
   - bero 12o: 溢价150+
   - firevps: 帖子少
+  - Hostsailor
+  - naranja
+  - servitro
   - ~~solidvps~~ : 活动特价鸡, 续费会涨价, 每年5%
   - 2c2g: racknerd, cloudcone, ccs, LocVPS-HK(线路+性能, 难push, 验手机)
-  - 1g: Hostsailor
 
 - ## 
 
@@ -2249,6 +2254,133 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
 - ## 
 
 - ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [不想买dartnode还有什么美国小钢炮推荐一下 _202611](https://www.nodeseek.com/post-1094638-1)
+- readydedis/firevps/Prepaid-Host/ph24/Naranja 都是我这周买的
+
+- ## [【仅代表自己的工程】bero系列各价位机器的替代品 _202611](https://www.nodeseek.com/post-1093600-1)
+十周年49o+89o = dartnode 35刀4c8g（这个主要跑渲染+agent，对大内存不是刚需，实测比两台加起来都快）
+老12o = firevps 13.89刀，性能更强的小钢炮，面板探针等小活
+
+因为bero老板的不回工单修机器，导致我使用成本大幅下降，但相应被跑路（dart）的风险大幅增加
+
+- 刚看了下bero快一周前的工单都还没回
+
+- ## [Bero重装后居然换CPU了... _202610](https://www.nodeseek.com/post-1019097-1)
+今天打算正式启用打项目，重装了一下发现CPU居然变了
+从原本的AMD EPYC 9275F 升级至 AMD EPYC 9575F
+难道重装还换母鸡了吗
+
+- 9275f 单核比9475f强
+
+- 越往上核心数量越多，其实越亏
+因为默频一直再降对瞬时动态有影响，4.1 GHz、3.65 GHz、3.3 GHz
+而且每个核心分到的L3缓存也降低了，10.67MB、5.33MB、4MB
+
+- 为啥不自己dd，感觉更干净
+  - 厂家有backup，不知道dd后还能不能用这功能
+
+- 不重装也会换，刚开始掉线上线之后就换了
+
+- 这点区别几乎等于没有吧，第一个是在凌晨的，那会领居们估计都在睡觉
+
+- 怎么还有说动态切换的, bero早就偷偷不停机热迁移了好吧，只不过你跑nq之类的测试，读的是缓存的数据，还没有重启的直接直读硬件信息就能读到cpu换了。你重启了缓存没了，表现就是重启了cpu就变了
+
+- ## [关于Bero十周年的升级 _202611](https://www.nodeseek.com/post-1043027-1)
+- CPU可能会换，我之前关机重启都换了。 数据备份什么的都不变，无损升级。
+- 重启一下都变了？
+  - 是啊 89的重启一下就从9275换成9575了 不过他家跑分都差不多没必要纠结这个，分数实在太低就发工单。
+
+- 我是纯自用 感觉 89欧 的配置又有些浪费，所以想升一下 69欧(主要是加一点硬盘到200G，115还是有点小了)，昨天我看界面上还有升级的提示，如果无感升级的话 我就直接升了
+  - 无损升级，什么都不变的。
+
+- 我看 9575 的单核分数，正常来说要更强一点？虽然说频率低了
+
+- CPU的L3缓存有限，核心再多也做不大，核心越多均分下来就越小
+而且9275F的基础频率就有4.1Ghz，都不需要加速，动态响应速度会更好，94和95都得加速才能达到
+
+- ## [刚刚bero给我关机了，然后重新开机CPU给我换了 _202611](https://www.nodeseek.com/post-1080260-1)
+  - 是刚刚给我关机了，我后台手动开机才换成了这个CPU
+  - CPU从 AMD EPYC 9275F 24-Core 换成了 AMD EPYC 9575F 64-Core
+  - 9575F的主频没有9275F的高, 是从9275换成了9575，主频低了
+
+- 这么好待遇不多要珍惜。你是买的哪个套餐？
+
+- 现在就9475和9575这两个了，还有一个epyc 9665的u
+
+- 这分降了可不少，好事还是坏事
+- 不仅cpu降了，内存读写和硬盘读写全降低啊，说明新节点超售更多了
+
+- 老CPU 9275的主频高，跑分好看，适合拿去搞活动吸引新用户。活动搞完就全部迁移到核心多主频低的母鸡上
+
+- 反正都是共享的不要计较那么多，也不能24小时不停跑满100%
+- 之前9275F的跑分1300+，共享资源别指望稳定了
+
+- 我觉得只是老cpu核心太少了不方便超售
+
+- ## [你们的bero cpu是9275f还是9475f _202610](https://www.nodeseek.com/post-981719-1)
+  - 9475f的频率只有3.65
+
+- ## [[出了出了]溢价140打包15.67欧余额，出Bero老12o _202611](https://www.nodeseek.com/post-1092367-1)
+配置：AMD 9575F 1C2G/20G，带独立ipv4v6
+
+12欧/年款（已开邮局），剩367天（剩余价值12.07欧）加账户余额15.67欧共折合202.44元，溢价140，打包 342元 出。
+
+全部为银行卡支付，无pp
+
+- 12o 有好几批， 如下图 [bero 1o ](https://cdn.nodeimage.com/i/ndO0pIgncn6KQBtdixuBYXJpGuhTkjqe.png)
+
+- ## 🆚 [欧洲小鸡对决 Bero 12o 1C2G20G vs Hostsailor $6 1C1G30G _202610](https://www.nodeseek.com/post-985838-1)
+- Bero还是顶啊，不管是U、内存、还是硬盘。 尤其是硬盘，正常U屌的，硬盘一般会有些拉，但我真没想到Bero给的硬盘也不错。
+  - 12o的硬盘太小了点，不知道用来干啥。
+
+- 可以挂下单核的计算任务？或者需要单核劲霸的项目？ 
+
+- 
+
+- ## [【已出】BeroHost-12o 性能小钢炮｜传家宝｜ AMD 9575F 1C2G ｜20G nvme｜无限流量 5Gbps口子｜UDP看Emby速度飞起 _202610](https://www.nodeseek.com/post-1010343-1)
+
+- ## [【NQ】Bero 12o 1c2G 小鸡，单核直逼 1800 分！ _202604](https://www.nodeseek.com/post-670279-1)
+  - 终于知道论坛里大家为什么更多地讨论netcup 1o而不是bero 12o了，看线路好像是绕英，直连延迟比netcup高一大截，属于是三网每一个能双用的，回头搭个节点试试，不行套CF照样是条好汉。
+  - 但是这个配置还是很顶哇，CPU 1核顶3核，2G内存也非常大方，硬盘还是NVME的，3个异机备份，有点东西。
+
+- [Bero-host 单核性能只有1800了，令人唏嘘 _202610](https://www.nodeseek.com/post-967298-1)
+- 去年的机器就是这个水平
+- 稳定1700-1800最后，就是这个水平了开始2000+是因为没开卖，新母鸡跑分当然高
+
+- [测评 bero再超兽要到1500的单核了 _202610](https://www.nodeseek.com/post-964717-1)
+
+- ## [[NodeQuality留档]BeroHost EPYC 9275F 1c2g 14个月 12o _202510](https://www.nodeseek.com/post-468182-1)
+两款都是12o
+EPYC 9275F
+CPU: 1
+RAM: 2 GB
+NVME: 20 GB
+IPv4: 1
+IPv6:1 /64
+Traffic : not sure
+无AFF直达：https://bero-host.de/server/prepaid-kvm-rootserver-mieten
+
+Ryzen 9950x
+CPU: 1
+RAM: 1 GB
+NVME: 10 GB
+IPv4: 1
+IPv6:1 /64
+Traffic : not sure
+无AFF直达：https://bero-host.de/server/prepaid-ryzen-vserver-mieten
+
+- ## [【测评】BeroHost 9950X 1C2G 20G 18 EUR / 年 性能小鸡 _202512](https://www.nodeseek.com/post-543430-1)
+  - BeroHost 一天一优惠的活动机 (12.14)
+  - AMD Ryzen 9950X 1C 2G 内存 20G 存储
+  - 流量 Fair Use, 当 10T/月 就好
+  - 亮点是 9950X 单核高性能，这家之前还做过 9950X 1C1G 12 EUR / 年的活动
 
 - ## [【Yabs】RackNerd 1.5 GB Ryzen 7950X 性能小钢炮 $9/年 _202611](https://www.nodeseek.com/post-1060067-1)
 - [【YABS】RN 闪购 1.5G AMD _202511](https://www.nodeseek.com/post-523615-1)
@@ -2260,16 +2392,6 @@ v6论坛搜索一下，手把手下asn v4 ipxo可以租 或者去看有些出租
   - 1C/1.5G/30G/4.88T/1Gbps
 
 - [【测试留档】RackNerd - 1.5 GB Ryzen 7950X VPS (BF2023)，19美元年付 _202605](https://www.nodeseek.com/post-724119-1)
-
-- ## [【NQ】Bero 12o 1c2G 小鸡，单核直逼 1800 分！ _202604](https://www.nodeseek.com/post-670279-1)
-  - 终于知道论坛里大家为什么更多地讨论netcup 1o而不是bero 12o了，看线路好像是绕英，直连延迟比netcup高一大截，属于是三网每一个能双用的，回头搭个节点试试，不行套CF照样是条好汉。
-  - 但是这个配置还是很顶哇，CPU 1核顶3核，2G内存也非常大方，硬盘还是NVME的，3个异机备份，有点东西。
-
-- [Bero-host 单核性能只有1800了，令人唏嘘 _202610](https://www.nodeseek.com/post-967298-1)
-- 去年的机器就是这个水平
-- 稳定1700-1800最后，就是这个水平了开始2000+是因为没开卖，新母鸡跑分当然高
-
-- [测评 bero再超兽要到1500的单核了 _202610](https://www.nodeseek.com/post-964717-1)
 
 - ## [【NQ存档】 FireVPS LXC 1C (5950X) + 1G + 15G + 1T $6.99 USD / Annually _202611](https://www.nodeseek.com/post-1041757-1)
 
@@ -2338,16 +2460,6 @@ D-4	2	8 GB	80 GB	10 Gbps	✅	✅ /64	€18	购买 D-4
 - ## [（nq留档）solid CA 4c2g50g 续费15.75$/年，kuroit SG 2c2g25g 续费15$/年 _202609](https://www.nodeseek.com/post-905396-1)
 - 
 - 
-
-- ## 🆚 [欧洲小鸡对决 Bero 12o 1C2G20G vs Hostsailor $6 1C1G30G _202610](https://www.nodeseek.com/post-985838-1)
-- Bero还是顶啊，不管是U、内存、还是硬盘。 尤其是硬盘，正常U屌的，硬盘一般会有些拉，但我真没想到Bero给的硬盘也不错。
-  - 12o的硬盘太小了点，不知道用来干啥。
-
-- 可以挂下单核的计算任务？或者需要单核劲霸的项目？ 
-
-- 
-
-- ## [【已出】BeroHost-12o 性能小钢炮｜传家宝｜ AMD 9575F 1C2G ｜20G nvme｜无限流量 5Gbps口子｜UDP看Emby速度飞起 _202610](https://www.nodeseek.com/post-1010343-1)
 
 - ## [【溢价300收】RackNerd 2025第三波闪购13.88$/year 2c2g 7950x _202611](https://www.nodeseek.com/post-1025442-1)
 - RN唯一值得溢价的一款，我400多收的
@@ -2426,7 +2538,10 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 
 - ## 
 
-- ## 
+- ## [一缩再缩，好像没啥能再抛的机器了 _202512](https://www.nodeseek.com/post-547528-1)
+  - 便宜鸡
+- 
+- 
 
 - ## [出一台 BreezeHost 的去年黑五 50 刀 AMD 盲盒 _202611](https://www.nodeseek.com/post-1044677-1)
 出一台 BreezeHost 的去年黑五 50 刀 AMD 盲盒，机器在洛杉矶，1Gbps，具体配置为
@@ -2434,6 +2549,53 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 256G DDR4 内存，4X2T SSD，带硬件阵列卡，当前做的是 RAID 10
 机器带 IPMI ，续费 50 刀，5000+剩余价值出
 
+# discuss-vps-regions/ww
+- resources
+
+- cons
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [大佬们有没有英国小小鸡推荐 _202611](https://www.nodeseek.com/post-1033234-1)
+  - 独角鲸，买了个0.2刀的，ipv6已经拉起来了
+
+- 我独角鲸上买的英国nat, 只用来wificalling, ，每个月0.3刀，我觉得挺好
+
+- isvoro 有个uk 双isp的伪家宽，我用过可以拉起的
+
+- ## [￥100出massivegrid 3年付$23.98小鸡 原邮 _202611](https://www.nodeseek.com/post-1047087-1)
+  - [【已出】100出个massivegrid，伦敦，2028.10.27到期 _202508](https://www.nodeseek.com/post-412165-1)
+Special 2024 LET Offer H/A Cloud VPS in London
+1C1G, 32G硬盘，20T流量
+2028.10.27到期
+续费23.98 USD
+三年付，又送了一年
+
+- ## [为啥欧洲小鸡的流量特别多 _202611](https://www.nodeseek.com/post-1070837-1)
+- 宇宙中心DE-CIX
+1. DE-CIX 是全球流量吞吐量最大的互联网交换中心之一（加上阿姆斯特丹的 AMS-IX 和伦敦的 LINX，构成了欧洲三大核心交换枢纽）。主机商只要在 DE-CIX 租用一个物理端口（如 100G 端口），就能与接入该交换机的上千家运营商、Cloudflare、各大 CDN 及云厂商直接免费交换流量。只要流量不走昂贵的跨洲国际出口，边际成本几乎为零。
+2. 与亚太地区（香港、新加坡、日本）严重依赖高价海底光缆、且被少数 Tier-1 运营商垄断不同，欧洲大陆跨境陆地光缆网络高度密集、带宽资源过剩。即便是不走 IXP 的付费国际带宽（如 Cogent、Hurricane Electric、Arelion），欧洲的每 Mbps 批发价也仅为亚太地区的几十分之一。
+3. Hetzner、OVH、Netcup、Contabo 等欧洲本土大厂长期采取“高配低价 + 大流量包”策略（例如 Hetzner 标配 20TB 流量，OVH 标配不限流量）。在这种市场环境下，下游专门做廉价小鸡的商家如果不给大流量，根本无法在价格战中生存。
+4. 绝大部分在欧洲本地的 IXP 内部就直接完成了闭环传输，极少产生高额的跨大洲结算费用，因此商家敢于放心超售大流量配额。
+
+- 亚太带宽贵
+欧洲普遍便宜
+
+- ## [有没有便宜性价比高的欧洲鸡 _202607](https://www.nodeseek.com/post-838674-1)
+- delux以前有9o一年的
+
+- massivegrid 以前有24刀3年英区，偶尔停机
+最近 GPT Team 时候用，感觉直连都还行，但懒得挂探针，不知道最近怎么样了
+
+- 那必然是netcup
 # discuss-vendors
 - vendors
   - 常见上游: netlab, kurun, kirino
@@ -2448,17 +2610,129 @@ AMD EPYC 7742 64-Core Processor @ 2250.000 MHz ，单核得分1568，GB6得分10
 
 - ## 
 
-- ## 
+- ## [EuGameHost LA 的 6英镑 一年的小鸡 半年了 一直有货｜无AFF _202612](https://www.nodeseek.com/post-1097836-1)
+缺点：跟CCS坐一桌，且严格限制IO，几乎是TF卡，rDNS需付费。
+优点：便宜，支持25出站
 
-- ## 
+- 购买的时候记得换地区，英区有税
+  - 是的，要填写美免税区，或者直接中国大陆地址
 
-- ## 
+- 拿来当落地，偶尔一用。
 
-- ## 
+- [EuGameHost $8/年 美国原生IP 1C1G10GB 1Gbps@1TB 独立IPv4 AS203758 _202612](https://www.nodeseek.com/post-1098185-1)
+CPU：1 核
+内存：1GB
+硬盘：10GB *（限IO，工单解除）
+带宽：1Gbps，1TB / 月流量
+IP：美国独立 IPv4
 
-- ## 
+- 潭里不少折价出的帖子，LA NQ也很多
 
-- ## 
+- ## [eugamehost 6英镑（约8美元）/年 英国 1C1G10G 带V4 _202510](https://www.nodeseek.com/post-490176-1)
+- 邮件写明了默认防火墙全开，要自己去加规则
+
+- ## [【情报】EUGAMEHOST 6英镑年付小鸡 带IPv4 G口 1TB流量 支持PayPal _202510](https://www.nodeseek.com/post-490218-1)
+  - 注册请不要选英国地址，货币保持英镑结算
+
+- 我买了正常啊，就是要自己设置防火墙，包括22，添加那个Filter, 才能连SSH，唯一缺点就是存储IO非常慢，解锁不错，但延迟一般，毕竟不是优化线路
+
+- 连个测评都没有就想吃aff？ 闹麻了
+
+- 这家我有一个免费服务器，年初用到现在，没掉过几次线，非常稳定。当然也只是放着没有使用。
+
+- ## [eugamehost的6英镑年付小鸡测评 _202510](https://www.nodeseek.com/post-490311-1)
+  - 流媒体解锁测试，GB很不错，但是不支持Gemini, 还有6英镑1年的，别选英国地区
+
+- 不是说网络不通吗？
+  - 要设置防火墙
+
+- ## [脸黑，Eugamehost买了个广播。。 _202608](https://www.nodeseek.com/post-869182-1)
+  - 还说能找客服换不，不能我就退了
+  - IP还被滥用过
+
+- 我有一台乌克兰的，还好，比原生那个被tag的还少
+
+- 我给换了 原生IP到手
+
+- 我看能不能要到195.72.x.x 和他提了这个段了
+
+- 原生是原生 但是咋挺红的
+  - 能拉wificalling就行了，红不红不重要
+
+- 我是原生ip太红了 被我换成广播了 估计很难换回来了
+
+- 
+
+- ## [难绷，massivegrid也要涨价了 _202610](https://www.nodeseek.com/post-1011215-1)
+  - Migration date: 1 December 2026. Our team will upgrade your services on this date. No action is required on your part.
+  - Pricing: Your recurring price will be adjusted to the new plan’s rate from your next renewal, in line with your current billing cycle. You can review the updated pricing in the Secure Customer Portal after the upgrade.
+- 伦敦一直不稳，涨价就退了
+  - nyc似乎还行，一直吃灰也没咋用过
+
+- ## [MassiveGRID，4年付/23.98美元，10美元/年，平均最低0.49 美元/月，英国原生IP，可选：伦敦/纽约/法兰克福 _202509](https://www.nodeseek.com/post-451511-1)
+1C 1G , 32 GB SSD、20 TB流量 3年付 23.98刀
+
+1C 2G , 32 GB SSD、20 TB流量 3年付 28.28刀
+
+2C 4G , 128 GB SSD、20 TB流量 3年付 70.64刀
+
+4C 8G , 256 GB SSD、20 TB流量 3年付 141.28刀
+
+8C 16G , 512 GB SSD、20 TB流量 3年付 282.56刀
+
+可以自己加配置，可以换IP，平均最低0.49 美元/月，可以选择伦敦，法兰克福，纽约。
+伦敦是原生IP，选择3年付额外送一年=4年，发工单给客服加一年，可以发工单换地区
+
+终身价格：折扣价将永远有效。
+永久升级节省：以当今无与伦比的价格升级未来的任何资源。
+
+2003 年 7 月创立了托管服务提供商。MassiveGRID 是他们的全球品牌，成立于 2014 年 4 月
+
+测试IP
+纽约: 185.122.165.54
+伦敦: 185.85.242.22
+法兰克福: 185.168.193.103
+
+- 刚去论坛搜了这家的黑历史，只能说除了便宜之外全是黑点
+
+- 
+
+- ## [eugamehost 6英镑（约8美元）/年 英国 1C1G10G 带V4 _202510](https://www.nodeseek.com/post-490176-1)
+- 7.2英镑啊
+  - 换个国家看看，注册别选英国
+
+- 邮件写明了默认防火墙全开，要自己去加规则
+
+- ## introduce massivegrid vps and its company
+- MassiveGRID traces its hosting operations back to 2003 and operates legally as MassiveGRID Ltd, a UK private limited company incorporated in London in May 2016 (Company No. 10200892).
+  - MassiveGRID is an international cloud infrastructure and managed hosting provider. It was founded in 2003 by Vasileios "Vasilis" Stoidis, who is still closely involved as founder and CTO. 
+  - The current UK operating company, MASSIVEGRID LTD, was incorporated in May 2016. It has a fairly compact specialist team, with locations in London, New York and the Athens area.
+  - It positions itself differently from budget hosts. Its focus is high-availability cloud infrastructure, built on KVM virtualization, Proxmox high-availability clusters, redundant networking and Ceph-based all-NVMe storage. Besides VPS, its lineup includes managed cloud servers, dedicated servers, GPU servers, Forex VPS, and cPanel, WordPress, WooCommerce and Nextcloud hosting. It is also a certified cPanel partner.
+  - Data centers are in New York, London, Frankfurt and Singapore. DDoS protection is included, and plans are scalable.
+  - Terms include instant activation, a 15-day money-back period, no long-term contracts and free migration support.
+
+- MassiveGRID differentiates its VPS lineup by running virtual machines on multi-node Proxmox HA clusters backed by triple-replicated Ceph NVMe storage. If a physical host fails, the cluster restarts the VM on a healthy node without losing disk data.
+  - Each VPS runs on a Proxmox HA cluster with redundant shared storage, so a single physical server failure shouldn't take your VM down. The cluster has 3+ physical nodes and 3x data replication.
+
+- 
+- 
+
+- ## introduce EUGameHost vps and its company
+- EUGameHost (legally EUGameHost LTD, UK Company No. 14794898) is an independent British hosting provider founded in 2017 and headquartered in Catfield, Norwich, Norfolk. Originally focused on DDoS-protected game servers (Rust, ARK, Minecraft, FiveM), the company has expanded into general-purpose VPS, high-frequency Virtual Dedicated Servers (VDS), bare-metal dedicated servers, and colocation.
+  - EUGameHost says it has been running game servers since 2017, using hardware it owns and operates itself, and offers game, VPS, virtual dedicated and dedicated hosting. Its Steam group lists a founding date of September 9, 2017.
+  - Eugamehost Ltd is an active company incorporated on 12 April 2023, with its registered office in Great Yarmouth, Norfolk. It also has its own network presence, with an autonomous system (AS 203758) registered to EUGAMEHOST LTD in the UK.
+  - In 2025 it moved into data centres: NorwichDC is a small regional data centre owned and operated by EUGameHost, offering colocation.
+
+- Owned UK Facility & Expansion: Unlike pure resellers, EUGameHost owns its server hardware and operates its primary data centre facility in Norwich, UK. It also offers low-latency London-routed UK deployments and a US West Coast location in Los Angeles, California.
+
+- Network & ASN: EUGameHost operates under AS203758 (EUGAMEHOST LTD), peering with upstream transit providers such as GSL Networks (AS137409) and ClearStack (AS199792)
+
+- A core selling point is always-on, included anycast DDoS protection (advertised up to 30 Tbps) with application-layer filtering and query caching designed to scrub volumetric floods and game-server query attacks without null-routing customer IPs.
+
+- 
+- 
+- 
+- 
 
 - ## [hostodo 这家的vps质量怎么样? _202607](https://www.nodeseek.com/post-820067-1)
   - 今天发现了这家有个2核2g的vps 不知道他家质量怎么样，有用过的友吗？
@@ -3236,6 +3510,13 @@ dedirock配置1c2.5g 15gb 6.45$/year
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## [🎉【双十一抽奖(已开)】+【折扣码】独角鲸｜全球落地 NAT-VPS 🎉 _202611](https://www.nodeseek.com/post-1044911-1)
+  - djj有个全球落地的，是论坛老哥弄得，全球各地ip都有，一个月0.4美元左右， 有美国和香港两个入口
+
 - ## [Nat 小鸡 你们推荐哪家的 进来讨论一下 _202608](https://www.nodeseek.com/post-852683-1)
 - 都是超售，能开多少台拼的是老板的道德底线
 
@@ -3822,6 +4103,229 @@ SG3区-SG7区全部清退
 - ## 🚀 [【懒猫云】新起的Nat小鸡商家，主营小鸡，不定时发免费鸡 _20251007](https://www.nodeseek.com/post-470939-1)
   - 专注搞偏冷门地区的一个Lxc商家，虽然目前上架的服务器不多，但主打一个性价比，售后服务都在线，大量便宜Lxc小鸡，群组也会不定时发放免费鸡（支持上交自己空闲的服务器切小鸡回本）。
 
+# discuss-vendor-dmca/buyvm/alex/ava
+- resources
+  - [avahosting的用户空间 ](https://www.nodeseek.com/space/32945#/discussions)
+  - [Alexhost的用户空间 ](https://www.nodeseek.com/space/32706#/discussions)
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [求大佬们推荐个抗投诉的机子 _202609](https://www.nodeseek.com/post-953983-1)
+- 好好奇服务器抗dmca，但是域名注册商不会收到abuse吗
+
+- [抗dmca vps推荐 _202606](https://www.nodeseek.com/post-758375-1)
+- https://ihostart.com/，但性欲不佳警告，但灵车警告，在用
+- https://kyun.sh/，这商家罗马尼亚地点的鸡抗DMCA，因为是ihostart下游，但富贵鸡，用过，荷兰地点新出的不知道抗不抗DMCA，美国地点是crunchbits下游绝对不抗
+- 或者你可以用ihostart的上游数据中心 https://www.voxility.com/ ，但只卖杜甫/母鸡，但不确定抗不抗DMCA，我猜应该是抗的，毕竟是ihostart上游，记得地点别选美国的，盲猜选罗马尼亚的布加勒斯特可能能抗DMCA，其他地点不知道了，没用过
+
+- ## 🛒 [Ava.hosting – 你的钱包还没准备好！8 折优惠 + 抽奖 + 1024 台 Nano VPS 大补货！ _202611](https://www.nodeseek.com/post-1064355-1)
+  - 新增并补充了 1024 台 Nano VPS 的库存
+
+- ## [Alexhost、Avahosting和Avenacloud这三家啥关系？ _202507](https://www.nodeseek.com/post-409163-1)
+  - 谁是谁的马甲？？？
+
+- avahost和alex是一家的，因为有一次在nodeseek发推广切错号了
+
+- ava.hosting 的客服邮件里写的都是 alexhost，另外那家不知道。
+
+- ## [avahost的那个11o抗版权的机器怎么样？ _202605](https://www.nodeseek.com/post-720838-1)
+  - 才用一晚上，没啥问题，但是这机器主要用途是抗投诉，如果你只是拿来科学建议别买，机子口子不大，性能也孱弱
+- 以前用过一段时间。
+没掉过线，就是性能很烂，口子也很小。
+
+- 他家的cpu性能很差GB5 200分
+
+- 适合反代版权网站抗投诉，主要挡在前面，其他没啥用，带宽小，ip脏，摩尔多瓦很多服务用不了
+
+- ## [一台能赚钱的小鸡avahosting 11€/年 抗DMCA机器 _202611](https://www.nodeseek.com/post-790818-1)
+不知不觉买了又卖了好多小鸡了，目前为止手上还有十几台机器，基本都在吃灰
+之前ava活动时鸡瘾犯了，买了一台这个小鸡，不得不说这机器性能是真差，跑完NQ后就挂着探针吃灰
+后来想着他抗DMCA，给他挂了traffmonetizer
+没想到给我了个惊喜，一个半月，跑了3刀
+第一次碰到这种能赚钱的小鸡，发帖纪念一下
+
+- 一个半月3刀？
+我之前十台独立ip小鸡，差不多一年也才10刀
+
+- ## [【慢讯】AVAHOST注册 . RU域名 1欧 _202505](https://www.nodeseek.com/post-339323-1)
+  - 听说ru域名会突击审查，非ru居民慎重。
+
+- 到时候申请证书都不给你就老实了
+1o也是钱
+
+- ## 💡 [【不收了】avahosting 11€/年摩尔多瓦 抗投诉 _202608](https://www.nodeseek.com/post-878580-1)
+- 据说CF只是会转发DMCA给主机商和域名商，不会处理轻的。那套个CDN，然后设置源站就行了
+
+- 注册一个.ru，主机和域名都要抗投诉
+
+- ## [AVAHosting VPS nano 抗DMCA 无限流量 可以关注抢购一下 _202611](https://www.nodeseek.com/post-1064489-1)
+  - 罗马尼亚 新ip
+  - 无限流量，不吃DMCA，挂个pt刷一刷很巴适 尤其是filelist，总部就在罗马尼亚
+  - 这个是吃不了码的（即使显示已经抵扣），我问了，就是11€/y
+
+- Ava 在国外论坛风评不太好。抗 DMCA 的商家比它好的多的是，带宽慢，稳定性也一般。才 100M 的口子，拿来做站根本扛不住，不值。
+而且封号特别快，真不值当，比它好的选择太多了。再说摩尔多瓦马上要入欧了，退出独联体加入欧盟之后，你觉得无视版权还能稳多久？
+
+- 20G硬盘怎么刷pt？
+  - vt配置好规则 或者热门包分片 简单的
+
+- 另外别被"无限流量"唬住了，100M 的口子满速跑一个月也就 32T 左右
+我一天就能跑这么多
+
+- ## [收AVAhosting摩尔瓦多IP的11欧 _202611](https://www.nodeseek.com/post-1064699-1)
+  - 现在新买都是罗马里亚，想要摩尔瓦多抗
+
+- 罗马尼亚不也抗DMCA
+  - 我已经有3台罗马里亚的机啦，纯属想要台摩尔
+
+- 啥用途啊这种鸡
+  - 前置
+
+- ## [Avahosting11欧这款稳定性怎么样？ _202611](https://www.nodeseek.com/post-1064888-1)
+  - 放的真多，感觉没多少人买
+- 口子是小了点，挂着bt用了1年多配合上Google drive 下片
+
+- ## [avahosting有人买过这个家吗？怎么样，想整个低价备用机，这家能行不，11欧一年1个IPv4，16个IPv6 ，100Mbps 端口速度，无限带宽 _202611](https://www.nodeseek.com/post-1072878-1)
+  - 就是弄个低价备用机 以防失恋没太高要求这家挺便宜的
+
+- 他家好像是个老商家了，在论坛这边也有账户和商家认证，机器用着没啥问题，在线率挺好的。如果是拿来当梯子就没必要买
+
+- 用了一段时间 似乎没啥问题，总体比较稳定。 就是这机器如果要拿来访问油管，貌似有点问题，我这里无法放视频，至于为啥不清楚，可能和IP归属地有关
+  - 问了问ai 核心原因在于 Ava. Hosting 的 IP 段因长期被大量用作爬虫与抗投诉业务，导致整个 ASN（自治系统）被 YouTube（Google）列入了高风险风控名单。
+  - 接入 Cloudflare WARP：在 VPS 上安装免费版 WARP（以代理模式或仅分流 Google/YouTube 流量运行），将访问 YouTube 的出口 IP 替换为 Cloudflare 的干净 IP，通常能立刻解决无法播放的问题。
+
+- 摩尔多瓦的IP限制很多，而且距离遥远，它的机器适合反代涉及版权内容的网站，不适合代理用。
+
+- ## [AvaHost|摩尔多瓦vps测评|不限流量@100Mbps起|年付€11 _202404](https://www.nodeseek.com/post-99676-1)
+AvaHost，摩尔多瓦商家，成立于2001年，提供摩尔多瓦vps和独服。最近有年付11欧元vps活动，我们来看下他家的摩尔多瓦vps。支持PayPal付款。
+
+线路概况
+上游为ALEXHOST SRL。回程：电信走德国retn，联通走德国cogent，移动德国cogent→香港CMI。去程：电信走163→telia，联通走4837→法国orange，移动走香港CMI→美国cogent。
+
+小结
+不限流量很赞，适合落地，建站和本地业务。小白这个100Mbps带宽的小鸡貌似限速有点问题，能跑到G口，但是估计后期会修复，需要G口的可以直接购买月付5欧那款
+
+- ## [AVAHosting 🏷️ VPS Nano DMCA 摩尔多瓦 初体 🐔 _202611](https://www.nodeseek.com/post-1065784-1)
+  - 包含详细测试
+
+- ## [已出已出 60出一个AVAhosting抗投诉 _202611](https://www.nodeseek.com/post-1047247-1)
+  - 11欧一年，只挂了针登录都才一次，ns邮箱转移出
+
+- ## [抗投诉的只有摩尔多瓦吗？ _202609](https://www.nodeseek.com/post-912353-1)
+- 主要地区: 瑞士，荷兰，罗马尼亚，卢森堡，俄罗斯
+
+- ## [是不是所有荷兰机都抗投诉？ _202611](https://www.nodeseek.com/post-1032361-1)
+- 荷兰的不清楚。瑞士有buyvm, 摩尔多瓦有alexhost和ava.hosting.
+PS: buyvm目前有且仅有瑞士机房抗dmca投诉，其它区域不抗。alexhost也类似，只有摩尔多瓦抗投诉。
+
+- 并不是，需要看商家的tos里对dmca投诉的处理方式。
+- 主要还是看商家TOS
+- 不是，其实大多数荷兰机器都不抗DMCA
+
+- 不是，一般dmca的ip脏的不行 
+
+- ## 🛒 [[换机] 出"buyvm CH RYZEN KVM 512MB"年付30刀, 收"hostdzire SG Cloud VPS #1 ( Annually-Special )"年付38刀或45刀 _202611](https://www.nodeseek.com/post-1080587-1)
+
+- ## [buyvm的瑞士机房就是他们说的抗投诉的卢森堡是吧？ _202601](https://www.nodeseek.com/post-566840-1)
+这个？
+
+https://my.frantech.ca/cart.php?gid=39
+
+直接用这个反代大厂机器，不就可以稳定抗投诉了？
+
+- 是的，唯一一家公然宣布自己抗投诉的
+- BuyVM卢森堡迁移到瑞士了，DMCA政策不变，依然抗投诉。
+
+- 卢森堡机房迁移了，迁到瑞士了，现在瑞士是抗投诉的
+之前说是迁移到荷兰后来改成迁移到瑞士了
+
+- ## [收buyvm瑞士老款3.5/月，或者20/年 _202608](https://www.nodeseek.com/post-892693-1)
+- 老款也涨了啊。20一年的现在30一年。。。
+
+- [[已出]Netcup老1欧（1o），Buyvm瑞士老20刀/年 _202608](https://www.nodeseek.com/post-860849-1)
+  - Buyvm现在是20刀，从下次续费起将为30刀，仍属低价套餐。 余值+60，合计125元，改邮箱 （1+0.5+10，10G口无限流量）
+
+- [[已出]Buyvm 瑞士（原卢森堡20刀/年） _202607](https://www.nodeseek.com/post-844525-1)
+- 1+512+10 10G口不限流量
+
+- ## [【完结】BUYVM - 卢森堡 / 瑞士 │ 10G网络 / 20刀/年 _202511](https://www.nodeseek.com/post-513853-1)
+  - AMD 7950x, 1 Cores 512 MB , 10 GB
+
+- ## [【已出】出Buyvm瑞士年付20刀 _202512](https://www.nodeseek.com/post-526740-1)
+以前的卢森堡迁移到瑞士
+升级7950x3d 512M内存 10G固态硬盘 升级10G出口 无限流量
+到期时间2026-12-01
+180出 push双方都要发工单 可以帮写英语小作文 已出
+
+馒头毕业了故出
+
+分享率：16.20
+上傳量：33.92 TB
+下載量：2.09 TB
+
+没加硬盘 我的刷流方法：
+本地nas 用Buyvm代理bt 但是不代理tracker 相当于白盒 本地cernet2免流
+
+- 33t都能算毕业了吗
+  - 永不删号就行 后面家宽刷点得了 没有那么大需求
+
+- 这个能自己去挂载硬盘吗
+  - 可以
+
+- 这样算违规，查到会ban的，小站可能没人管，大站会查的，不要学 总之不要学
+- mt站规写的不能代理tracker 代理了才违规
+- 实际负责下载的是buyvm盒子，但是用cernetIP汇报，这不是掩盖真实IP汇报么 楼主的情况还挺复杂，只能算代理下载吧
+
+- 这是刷pt的鸡 不能落地 无限流量有一个算一个ip都脏
+
+- ## [buyvm瑞士上游是哪家？ _202602](https://www.nodeseek.com/post-623601-1)
+售罄好久了，自从被收购，购买链接都被跳转到了母公司了？
+
+想直接购母鸡。
+
+以前一直用的blueangelhost这家的。但这家机器万年都是老古董不升级不更新。
+现在手头有点dmca的东西，需要隔离风险。没办法，又得搞了。
+
+- BuyVM瑞士的上游是HE/Cogent双线，托管于ISO 27001标准的母公司Cloudzy自有机房或设施
+
+购买链接如下（带aff）：
+https://my.frantech.ca/aff.php?aff=6622&pid=1423
+
+一般每天中午12点/下午一点放货
+
+- 荷兰dmca也比较松吧，Leaseweb的分销hostdzire也可以
+  - 不是所有的荷兰机子都抗DMCA
+
+- ## [盘点些抗投诉服务器 _202311](https://www.nodeseek.com/post-37497-1)
+PrivateLayer：瑞士服务器商，视听反盗版联盟AAPA荣誉认证
+vsys.host：乌克兰服务器商，视听反盗版联盟AAPA荣誉认证，乌克兰机房抗投诉（似乎托管了zlib）
+alexhost：摩尔多瓦服务器商，曾经有11.8年付的小鸡，自家机房抗投诉
+Novogara：曾经托管sci-hub
+webcare360.com：乌克兰、罗马尼亚机房支持完全抗DMCA
+bpw.sc：完全抗投诉，可随意滥用
+koddos.net：抗投诉，可滥用
+BuyVM：抗DMCA，需要遵守欧洲法律，便宜
+
+- 就想问问有没有能抗未成年的
+  - 你可以找找哪些国家不违法 ，配套服务器+域名来一套应该可行
+
+- 放自家硬盘里，家宽应该也是抗投诉的。
+难不成不删除给你断网 寄律师函
+- 中国家宽也抗投诉
+
+- 一般是做侵权类 影视类 卖假货 啥的灰产黑产居多吧
+
+- 罗马尼亚就算了，抗投诉不抗跑路
+
+- 杜甫可以看看WorldStream
 # discuss-vendor-lightlayer
 - ## 
 
@@ -4737,7 +5241,13 @@ IP质量，这里需要说明的是，如果不满意IP，在3天内可以提工
 
 - ## 
 
-- ## 
+- ## [整个鸡圈的黑五活动， 加起来都不如dartnode， 玩得真花 _202611](https://www.nodeseek.com/post-1091856-1)
+- 据说dartnode团队就5个人，母公司才十个人，卖大几千台机器咋维护啊
+- 主要是放20-30台正常，你一次丢150台，极端了
+
+- 3月交付， 超过PP维权时期了吧
+
+- 上一个黑五玩的最花的是VeloxMedia，也是大量不合理低价套餐，12月老板就说把业务卖了，新老板不认以前的套餐
 
 - ## [delux大盘太逆天了 _202512](https://www.nodeseek.com/post-525761-1)
   - 3.0-4.8 mb/s
@@ -6133,7 +6643,20 @@ MJJ群体 > 企业
 
 - ## 
 
-- ## 
+- ## [挂个骗子 被骗450买个记性 _202608](https://www.nodeseek.com/post-901689-1)
+骗子 TG 数字 ID：6132282586
+当时显示名：Uouo（约 9 天前刚改过昵称和头像）
+支付宝领取人：流川枫（广东惠州，137 **** 69，已认证）
+金额：口令红包 300 + 150 = 450 元（2026-08-29 23:14 发出）
+
+Telegram 数字 ID	6132282586
+打开对话	https://web.telegram.org/a/#6132282586
+当时显示名	Uouo（手机号隐藏，号段显示 Italy，注册 2023 年 6 月）
+Legend 账户	djdmrkk ss（邀请进空号，无服务）
+支付宝	流川枫 / 广东惠州 / 137 **** 69
+付款	口令红包 ×2，300 + 150，合计 450
+
+手法（典型「改邮过户」空账号）
 
 - ## [【曝光】 买鸡遇到盗号骗子，最后发现账号竟和某商家有关 _202611](https://www.nodeseek.com/post-1048831-1)
   - 收了这里的一号四鸡 

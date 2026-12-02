@@ -1242,7 +1242,9 @@ you might refactor/reorganize the tests architecture/logic to if it helps to mak
 when you improve the tests, you can also improve the source code logic by fixing or refactoring code. DO NOT get locked to the risk code that has weak or wrong logic, you should fix them.
 finally make sure all tests run and pass locally with npm. you can update/fix tests file by file progressively. outdated or over-complicated or hard-to-maintain tests can be removed or rewritten. 
 
-- you have improved the codebase several times, but running the tests/parity/scripts took a lot of time for your every improvement.  please refactor and improve the tests/parity/scripts/devops/ci to make it faster and more maintainable.  you may combine/deduplicate/reduce/clean/redesign some tests/parity/scripts/devops/ci/outdated/legacy if you need. update the readme/docs after your cleanup.
+- you have improved the codebase several times, but running the tests/parity/scripts took a lot of time for code changes/improvement.  please refactor and improve the tests/scripts/devops/ci to make it faster and more maintainable.  you may combine/deduplicate/reduce/clean/redesign some tests/scripts/devops/ci/outdated/legacy if you need. update the readme/docs after your cleanup.
+
+- tests should run fast on local mac and github ci linux.
 
 - tests is a little messy in this monorepo project. in all subpackages, move tests inside src folder to sibling test folders of src like apps/desktop/test, apps/server/test, packages/client/test...
 
@@ -1939,6 +1941,8 @@ EOF
 - 
 
 - please check whether the 4 ports are open and tcp/udp are working well on each vps.
+# naming
+- i want to add a prefix or suffix to word "agent" to express a feature of AI agent. I might use it as the logo or brand name for my agent/llm product. Please design some good names for me
 # more
 - When a task requires deleting, moving, or renaming more than one file, stop and present a clear list of affected files. Do not execute the command until the user provides approval or confirmation. 
 

@@ -661,7 +661,8 @@ The PSU Farmers Market takes place every Saturday morning near Portland State Un
 
 - ## 
 
-- ## 
+- ## This Apple Account was created for a different country/region. Go back and select that country/region, or choose a new Apple Account
+- 👷yaoo: 实测需要从 settings > apple account > media & purchases 登录 , 不能直接从 apple store 的app处登录
 
 - ## [欧洲appleid注册问题 - LINUX DO _202601](https://linux.do/t/topic/1494273)
 我想下载欧盟的 bybit app.
@@ -695,7 +696,13 @@ The PSU Farmers Market takes place every Saturday morning near Portland State Un
   - 后来尝试注册国区账号，也出现同样的问题。这个手机号之前用于注册过另一个 Apple ID。
   - 打了客服电话 貌似邮箱风控了
 
+- 是你的手机号注册太多账号了，换个手机号就行
+  - 👷yao: 实测是24h内一个手机号注册多个apple账号会提示 our account cannot be created at this time.
+  - 换个手机号就行了， 可以用国内手机号注册日区/美区账号
+
 - 直连现注册国区，再改外区，或者换手机号试试
+
+- 86可以注册美区，我的就是，但是不知道现在的规则，建议问ai
 
 - [If you can’t create an Apple Account or see “your account cannot be created at this time” - Apple Support ](https://support.apple.com/en-us/120636)
   - If you’re trying to create an Apple Account and see a message that says the email address or phone number is unavailable or can’t be used, then an Apple Account already exists that uses it. Try a different email address or phone number, or reset your password for that account.
@@ -825,6 +832,28 @@ when i enter the verification code, it tell me that your account cannot be creat
 
 - ## 
 
+- ## 
+
+- ## 
+
+- ## [iPhone注册谷歌账号不需要手机号 - LINUX DO _202611](https://linux.do/t/topic/3193162)
+  - 苹果真是无敌了，前前后后 5.6 个号了，都不需要手机号，现在也不需要。用 YouTube 注册完就是日区，用的 GCP 的日本机子，不需要什么家宽什么的
+  - 一个月了也没有要验手机啊，看情况吧，还能正常用
+- 你换设备，就会弹手机可以试试，哈哈哈容易废号
+
+- 注册到第 3 个号的时候就要求手机验证了，前两个号一登录网页，就提示要扫码验证或者接码验证。
+- 我一次最多两个，第三个就跳手机号了
+
+- 其实过几天不封号都会要你验证设备扫码，现在都不让你接码了
+
+- 够干净的安卓手机也可以，这种后面都要验电话号码啥的，验多了就没手机号了，动不动要你接短信，拿朋友家人的也不方便
+
+- 我也有用苹果设备注册了有 15 个左右，废了 7 、8 个，没有那么多电话来接码
+
+- 为啥我的 iPhone 和 ipad 现在注册都要短信验证
+
+- 我是注册成功了 马上去设置 2fa 哪些的时候不能设置 多点了几次就账号退出了 再登录就扫码验证了
+
 - ## 🇹🇷📌 [我是土耳其人：支付宝 ¥280 元开通Google AI Ultra 实测 _202611](https://x.com/0xbawan/status/2121820741088002479)
   - 先说结论：这条路我完整跑通了，而且 280 元买到的不是一个单品，是 Google One 的全家桶打包。
   - Google AI Ultra 5X，美区 $99.99/月，土耳其区苹果内购只要 ₺1, 989.99/月，折合人民币 280 元上下，不到美区的四折。
@@ -921,7 +950,9 @@ Phone：必填，别漏。 图里这栏当时就是因为空着被标红提示�
 
 - iphone 自带的邮件呀，里面添加账号谷歌，注册就行了，手机验证都免了
 
-- ## [苹果手机Gmail登录多个账号方法 - LINUX DO _202605](https://linux.do/t/topic/2214695)
+- ## 
+
+- ## 💡 [苹果手机Gmail登录多个账号方法 - LINUX DO _202605](https://linux.do/t/topic/2214695)
 我前面使用 Gmail 登录 google 账号的时候，登录 10 个就无法继续登录了，提示超过了最大限制，后面偶然一次发现一个方法：
 
 先正常登录，当后面继续登录的时候，提示超过了最大数量的时候
@@ -1759,6 +1790,56 @@ telnet smtp.aol.com 25
 - 對公用域名郵箱，對私用 outlook or Gmail
 
 - qq上面最多能添加3个邮箱
+# discuss-email-vendors
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## 
+
+- ## [cock.li 邮箱注册 2025 版 _202504](https://www.nodeseek.com/post-306529-1)
+cock.li 现在又恢复了，也改版了，所以再发一帖
+
+这个邮箱的优点
+容易注册
+匿名
+允许多账号
+不乱封账号
+
+缺点：发信容易进垃圾箱，甚至直接被拒收
+
+其他：可以修改密码，但无法找回或重置密码，忘记了密码就再也登录不了邮箱了，也没有二步验证、辅助邮箱、辅助手机这些，密码就是你唯一的登录手段
+无法找回或重置密码，所以要记住你的密码，忘记了就登不了邮箱了，找谁也没用
+
+注册
+填邮箱前缀，选一个后缀，输入密码2次，填写验证码，勾选同意 ToS 和隐私政策，点击 Register 按钮
+只要邮箱符合要求没被注册，密码符合要求且2次都相同，验证码正确，就注册成功了
+注册成功后，邮箱只能收信，发信需要到 https://cock.li/unblock.php 进行解锁
+在解锁页面，首先是勾选红框的那个框，这样在挖矿完成后就自动提交，不需要手动去点击下面的提交解锁按钮了
+
+收信别名
+邮箱的别名和之前一样，在你的前缀后加一个点再加上任意合法字符就行，比如说
+以下都是 都是 moonay@cock.li 的别名
+moonay.mail@cock.li
+moonay.nodeseek@cock.li
+moonay.mail+nodeseek@cock.li
+别名只是用来收信的，发信还是默认你自己的邮箱
+
+删除账号
+在这个页面提交删号申请 https://cock.li/delete.php
+注册不足30天的账号会在满30天后才被删除，删除后的邮箱应该不会被再次注册，我没删除过所以不清楚
+
+活了，甚至多了个后缀可以注册
+
+- 随时倒闭，居然还有人推，非蠢即坏
+
+- 活了吗？之前一只提示捐款警告之类好像要死掉样子
 # discuss-email
 - ## 
 
