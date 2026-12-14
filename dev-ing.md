@@ -114,10 +114,11 @@ serve -p 9000 --cors
 HOST=0.0.0.0 PORT=8080 react-scripts start
 next dev -H 0.0.0.0 -p 3000
 
-npm i -g npm yarn pnpm corepack serve @dotenvx/dotenvx  @kimuson/claude-code-viewer  @github/copilot
+npm i -g npm yarn pnpm corepack serve @dotenvx/dotenvx 
 @ooxml-dev/cli
+@kimuson/claude-code-viewer  @github/copilot
 @openai/codex @opencode/cli command-code
-npm up -g skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/dsh 
+npm up -g cf skills @getpaseo/cli @earendil-works/pi-coding-agent @deepseek-ai/dsh 
 ```
 
 - dev-goals 不能在产品中检验的技术不玩，注意产品化
@@ -351,24 +352,350 @@ npx -y @tencent-weixin/openclaw-weixin-cli install
   - 1206: boc 2233  
   - 1207-1215: estk max+ 
   - 1225: 海创账号解绑tg
+  - 双向 tg bot
+  - 注册微信号
+  - 
 
-你好，你这里的github用户号是什么邮箱啊？ outlook吗？ 
-我买过来能够永久使用吗？我想买之前微软outlook的GitHub老号。
-GitHub账密会发给我， 那outlook邮箱的账号密码会发给我吗？
+- card
+  - azure: outlook client id
+  - [Roogoo虚拟卡：仅需身份证，零开卡费，跨境支付新选择 _202603](https://www.nodeseek.com/post-641888-1)
+    - 首张卡片完全免收开卡费，但需要预存至少10USDT（约10美元）用于激活卡片, 激活后可直接用于消费
 
-## 1203
+## 1213
 
-This repo llm-hub-lite works well with the existing vps cluster.  It supports to automactically deploy various docker services with woodpecker ci/cd when i git push to github. it contains a lot of bash scripts.
-- I want to create a new VPS cluster as separate internal development or testing environment.  This repo might not be used directly and many configurations might be changed. A new repo might be created at `../llm-hub-red` with improved or better solutions for devops/ci/cd. 
-- Not all existing docker services in this repo will be deployed at once, i might just deploy a few services for testing at first, like aichorouter(new-api), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus), aichor(paseo), status(beszel), verge(hysteria2), vless/reality/vision . unmentioned services like observer(openobserve)/opencloud/filer/restic/librechat... might be considered but should not be implemented for now.
-- please design a flexible/extensible solution to make it easy to change domains/vps/services. this repo uses `aichorage.de` as root domain in cloudflare. the new repo will use `aichorage.dpdns.org` as root domain. please make it easy for me to change domain and add/replace vps in the future.
-- Please analyze existing architecture/services/config/code, then make a plan to create a new vps cluster/solution at `../llm-hub-red` as separate dev/testing environment. 
-- Is it a good idea to use ansible or terraform or kubernetes?  I don't have enough understanding for devops tech stack. Please give me some suggestions, then make a comprehensive plan.
+- TrollStore-MuffinStore
+  - gmail: 6.0.24xxxx, 实测下载要用 6.0.24.68
+  - google: 340
+  - youtube: 20.21.6
+  - outlook: 4.2320.0, or any 4.2330.0–4.2335.0
 
-- sudo timedatectl set-timezone Etc/UTC
+- outlook please check your network settings and try again 2603
+  - 开关飞行模式，就可以正常注册了
+
+- introduce iphone model: MKQM2ZP/A
+  - MKQM2ZP/A is the Hong Kong and Macau version of the Apple iPhone 6s. It's a factory-unlocked 16GB model in Rose Gold, built on the A1688 hardware.
+  - 机型：iPhone 6s，2015 年 9 月发布，是苹果首款加入 3D Touch 和玫瑰金配色的机型。
+  - 型号编码：开头 M 表示零售版，结尾 ZP/A 表示中国香港和澳门地区销售的版本。
+
+7464528071
+jefferybaker@szlottery.eu.org
+
+7391338236
+邮箱： aajs96933@gmail.com
+名 (First Name)： Jiade
+姓 (Last Name)： Yang
+生日 (DD/MM/YYYY)：25/07/2005（2005 年 7 月 25 日）
+官网临时密码：Hello1532598158.
+临时 4 位安全 PIN：3770
+密保答案（按官网实际下拉项选其一即可）：
+出生城市： Bristol
+第一只宠物： Milo
+母亲姓氏： Clark
+英国地址：Flat 4, 18 Oxford Road, Manchester, M1 5QA
+
+7346220872
+cecilcooper@szlottery.eu.org
+
+7770757209
+seanrichardson@szlottery.eu.org
+
+7346883241
+travisbaker@szlottery.eu.org
+
+7918554342
+lechen88588@gmail.com
+重新发号
+
+## 1212
+
+7350754073
+定制ldo01 hermess113
+lechen88588@gmail.com
+le chen 
+
+782xx1826
+定制ldo02 hollisk
+ya.dongxu13@gmail.com
+名 (First Name)： Liam
+姓 (Last Name)： Turner
+用户名 (Username)：hollisky
+
+779xx1486
+定制tg_th991 VOXI
+l182291864@gmail.com
+MAX LACK
+
+- 12日下午买bybit
+788xx7653
+barbchapman@szlottery.eu.org
+
+779xx4990
+nathanroberts@szlottery.eu.org
+
+ ~~emmamontgomery@szlottery.eu.org~~ 
+
+## 1211
+
+- i just registered and got 2 voxi number with 2 ordering emails, then i exported the qrcode in mails to local images , then i scan the qrcode to get phone numbers,  but i cannot tell which phone number   belong to which qrcode and email.
+  - The most reliable way to match numbers to emails is the VOXI account. Sign in to My VOXI (app or website) with each order email. The number shown there belongs to that order.
+
+## 1210
+
+- 爱思/i4Tools
+  - 商业闭源软件；集验机、刷机、备份、文件管理、IPA 签名于一体的 PC/Mac 工具
+  - 主要依赖 Windows / macOS 电脑（配手机端辅助）
+  - 全版本通吃（包括最新的 iOS 18 / 26 / 27）
+  - 走苹果官方签名机制（免费 Apple ID 自签 / 导入付费 P12 证书）
+  - 免费 Apple ID 自签仅 7 天有效，到期闪退需重签；且最多同时激活 3 个应用
+  - 普通沙盒权限（只能装常规应用或已注入插件的 IPA，无法提权）
+- 巨魔/TrollStore
+  - GitHub 开源项目（opa334/TrollStore）；专注于 iOS 端的永久 IPA 安装器
+  - 纯手机端独立运行，安装完成后彻底脱离电脑
+  - 仅支持 iOS 14.0 beta 2 ~ 16.6.1（含 15.8.x）、16.7 RC 及 17.0；17.0.1 及以上全线不支持
+  - 利用系统底层 CoreTrust 签名校验漏洞，绕过苹果签名验证
+  - 永久有效、永不掉签、无安装数量上限
+  - 支持任意系统权限（提权/局部 Root）：可装 Filza、Apps Manager、系统级录屏/录音、后台保活、修改系统参数等准越狱工具
+  - 巨魔不会修改系统根分区，也没有完整的越狱环境（不能直接装传统越狱插件修饰系统全局 UI）。正因如此，它的稳定性极高（重启不失效），而且极难被银行、支付、游戏等 App 检测到越狱环境。
+
+## 1209
+
+- [日常4-mac商店账户退出和qq多账户登录 - 小红书 _202604](https://www.xiaohongshu.com/explore/69dc55f3000000001d01bc8a?xsec_token=ABJD_HqmkPI3yn-sx2QIQ1DEfBClw1Rpp6OzXTaYmRBpU=&xsec_source=pc_search&source=web_explore_feed)
+  - cmd + N , qq mac版支持登录多个qq账号
+
+## 1208
+
+- 💡 Best Practices for Managing 200 Users in Stalwart
+  - Keep a single source of truth (CSV/JSON + idempotent script): Generate or maintain a local roster (e.g., users.csv with name,domain,password,role,group,quota) outside Git or encrypted with SOPS, and drive both Stalwart and Pigeon from that same roster.
+  - Manage capabilities via Roles, GroupAccounts, and Domains—not per-user edits: Put internal test users on a separate subdomain (e.g., @test.szlottery.eu.org) or assign a custom Role (Testing vs Sales) and StorageQuota (maxDiskQuota, maxEmails) in bulk rather than editing 200 accounts individually later.
+  - Be careful never to delete/recreate Accounts unnecessarily: deleting an Account in Stalwart destroys all stored mail under it. Make scripts query existing accounts first and only create missing ones or update existing ones.
+
+- How to Create 200 Users in Stalwart (Manually vs. Programmatically)
+  - replaced legacy /api/... REST endpoints with JMAP (/jmap/) and stalwart-cli.
+  - SCIM /scim is Enterprise-only
+  - Option A (Recommended): Programmatic batch via JMAP x:Account/set
+  - Option B: stalwart-cli
+
+- How to Add All 200 Users to Pigeon
+  - In Pigeon, accounts are stored in /app/data/outlook_accounts.db (compose.yml.j2) and imported in bulk via add_accounts_bulk, which writes in a single SQLite transaction and skips duplicate emails automatically.
+  - Create separate Pigeon Groups & Tags first (Note: Pigeon Groups are UI folders in SQLite, unrelated to Stalwart GroupAccounts)
+
+- Stalwart - "User account" vs "Group account"
+  - Choose User account for an individual human user, an admin account, or an app/bot that needs its own username + password / app password / API key to connect via IMAP/SMTP/JMAP/Webmail.
+  - Choose Group account for a shared team inbox (like support@szlottery.eu.org if multiple people share it) where team members log in with their own User accounts and access/reply from the shared mailbox without sharing a password.
+- Want multiple team members to share one mailbox + reply as news@ using their own logins (in a client that supports shared IMAP folders or JMAP)?
+  - Use GroupAccount (news@szlottery.eu.org) + UserAccount members (user1@, user2@).
+- Want emails to news@ to land directly in each member's personal Inbox (no shared mailbox)?
+  - Use a Mailing List instead.
+- make user1@szlottery.eu.org a member of news@szlottery.eu.org (memberGroupIds).
+- Can you log in directly as news@szlottery.eu.org?
+  - NO
+- user1@szlottery.eu.org always logs in with user1's own username and password, and Stalwart automatically exposes news@szlottery.eu.org to user1 because of group membership.
+  - Emails sent to news@szlottery.eu.org are delivered into news@szlottery.eu.org's own shared mailbox. they are not copied into user1@szlottery.eu.org's personal Inbox
+  - When user1@szlottery.eu.org logs into `IMAP`, LIST shows news's folders under Shared Folders
+  - Because access_token.is_member(news_id) is true, MailboxRights::Member gives user1 full rights on news's folders (read, mark read/unread, move, delete, create subfolders).
+  - Note on POP3: `POP3` cannot see Group mailboxes.
+  - user1@szlottery.eu.org can send as news@szlottery.eu.org out of the box
+
+- Important Caveats to Check with Your Mail Client (e.g., Pigeon / Thunderbird / Webmail)
+  - Does the client support IMAP Shared Namespaces (Shared Folders/...)? Full desktop/webmail clients (Thunderbird, Roundcube, SnappyMail, Apple Mail, etc.) or JMAP clients automatically show Shared Folders/news@szlottery.eu.org/Inbox.
+
+- 📌 In Stalwart, a Mailing List (MailingList) is a pure recipient-expansion / distribution list—it has no mailbox, no login, and no permissions of its own. When mail arrives for a mailing list, Stalwart replaces the list address with all of its target addresses at the SMTP/queue level.
+  - It has no credentials, roles, permissions, quotas, or storage/mailbox.
+  - Its primary address (name@domain) and aliases are indexed in the same global Property::Email table as accounts, so an address like news@szlottery.eu.org can belong to either a MailingList or an Account (UserAccount / GroupAccount), never both.
+- create a mailing list: Name + Domain (e.g., all-staff@szlottery.eu.org or notify@szlottery.eu.org)
+  - Any sender (internal or external) emails all-staff@szlottery.eu.org. Stalwart expands it and delivers an independent copy to every recipient's own inbox (or queues outbound SMTP for external recipients).
+  - 💡 Mailing List: Email forwarder / distribution list (1-to-many fan-out), no mailbox, Independent per user, supports external emails, Works in any client (including POP3 or basic INBOX-only clients)
+  - Group Account has its own mailbox
+- When an email is addressed to a MailingList (or its enabled aliases / sub-addresses), During SMTP RCPT TO and spooling, Stalwart removes the list address and adds each member address as a recipient (ignoring duplicates across the message).
+  - If a MailingList has no valid recipients (expanded.is_empty()), SMTP rejects it with 550 5.1.1 Mailbox does not exist.
+- Unlike GroupAccount, UserAccount has no link to MailingList
+  - users cannot send emails with From: set to a MailingList address.
+  - note: Stalwart’s MailingList is a distribution/forwarding list, not a discussion-list manager like Mailman (there are no subscriber-only posting rules, moderation queues, or list archives built into MailingList).
+
+- 🤔 outlook: Please contact your Internet service provider since part of their network is on our block list (S3140).
+  - Because budget VPS providers (like ColoCrossing, RackNerd, OVH) frequently recycle IP addresses that may have had poor sending history under previous owners, Microsoft blocks entire /24 subnets by default until the new legitimate owner requests a delisting.
+  - Submit Microsoft's Delisting Request
+  - https://sender.office.com
+  - Enter your email (jinyaoo86@outlook.com) and the sending IP
+  - 似乎outlook要在这个网址提交 https://support.microsoft.com/en-us/getsupport?oaspworkflow=start_1.0.0.0&wfname=capsub&productkey=edfsmsbl3&locale=en-us&ccsid=635900597399910848
+
+- 
+- 
+- 
+
+## 1207
+
+- i have shared a file, in the share dialog, "copy to clipboard" vs "copy download link to clipboard"
+  - Copy to clipboard: Opens the web viewer/share page so visitors can view/preview the file in-browser, download it, or click Share QR Code and Info in the sidebar.
+  - Copy download link to clipboard: Triggers a direct file download (or archive download for a folder) instead of opening the viewer/QR page; Disabled for upload-only shares.
+
+## 1206
+
+- 🤔 Geographic Route of bayverge4 & Local Clash Rules: bayworker_4 (vpsnerds-jp-1g) routes CN → US → JP → US → CN (~390–440ms physical RTT vs ~165–205ms on LA nodes bayverge0..3,5,6). Also, *.aichorage.dpdns.org lacked a DOMAIN-SUFFIX rule before GEOIP,CN, causing a 5.3s 1.1.1.1/8.8.8.8 UDP DNS timeout when opening cluster web apps on this Mac. since bayverge4/bayverge-hy2 is orphan services that can be used without visiting the US leader node. is there any way to make it faster like CN -> JP -> CN ?
+  - bayverge4 and bayverge4-hy2 already connect directly (Mac <-> bayworker_4) without touching bayleader. The ~390–440 ms RTT comes from Internet BGP detouring between your ISP (China Unicom Guangdong AS4837) and vpsnerds-jp-1g's upstream (Constant/Choopa Tokyo AS20473)
+  - Forward (Mac -> vps-jp): 120.80.205.173 (Unicom GZ) → 219.158.8.2 (45 ms) → 62.115.212.18 / 62.115.114.88 (Arelion AS1299, Europe/US) → Tokyo.
+  - Reverse (vps-jp -> Mac): 209.222.31.65 (AS20473 Tokyo) → 4.68.75.129 / 4.26.1.134 (Lumen AS3356, US West) → 219.158.3.213 (Unicom US-West) → Unicom GZ (378 ms).
+  - Because BGP hop selection is controlled by the upstream carriers (AS4837 and AS20473), no kernel/proxy config on bayworker_4 alone can force direct IPv4 (198.13.40.240) onto a CN -> JP -> CN submarine cable.
+  - Direct CN -> JP -> CN IPv4 requires a Tokyo VPS whose BGP blend includes Unicom AS10099/AS9929, SoftBank (BBIX), IIJ, CMI (AS58453), or CN2 GIA (unlike Vultr/Choopa AS20473).
+  - Option 1: Native IPv6 Direct. your Mac's en0 has IPv4 only (fe80:: link-local IPv6). If you enable native IPv6 (Bridge or DHCPv6-PD) on your Unicom modem/router so your Mac gets a 2408:... global IPv6, we can add an AAAA record (bayverge4-v6) so Clash connects to bayworker_4 over ~60–90 ms IPv6 while bayworker_4 still exits to targets over IPv4.
+  - Option 2: Relay via an Asia / CN-Optimized Node. 
+  - Option 3: Cloudflare CDN Tunnel. bayworker_4 is < 2 ms from Cloudflare's Tokyo (NRT) PoP. 
+  - Option 4: 
+
+- 🤔 for the llm-hub-bay 7 vps cluster, most service seems to bootstrap well. for proxies, bayverge0-bayverge6/bayverge0hy2-bayverge6hy2  seems to work, but latency for some proxies seems bigger then other US proxies. bayverge4-bayverge6(vless/hy2)  are prone to fail and seems much slower when i use clashx meta benchmark testing on this mac. finally update ~/.config/clash.meta/verge2609.yaml by moving bayvergeX ahead of euvergeX to make it easy to switch to them because bayvergeX is mostly faster than euvergeX.
+please do some testing with the services, review the plan and current code implementation, then continue to improve architectre, devops-toolchain and performance.
+llm-hub-bay is still beta software, legacy/unused code might be refactored or removed. compatibility layer is not required. using only the latest code is ok.
+please continue to improve.
+
+- On surging, the LXC kernel has NO_IPTABLES_NAT, so relays must run in userspace (xray dokodemo-door) rather than relying on iptables DNAT—which our native Xray relay engine supports out of the box for both TCP and UDP.
+
+## 1205
+
+- I want to create a new 7 VPS llm-hub-bay cluster as separate internal development or testing environment. 
+
+- 🤔 The original developer told me why he used wireguard instead of tailscale: A private mesh (10.77.0.0/24) solves cross-node postgres/redis security and eliminates all workerN-*-origin DNS records. 
+  - However, tailscaled runs in Go userspace using 70–130 MiB RAM per node (costly on 929 MiB euleader), depends on external control planes, and manipulates policy routing/fwmark in ways that can conflict with Hysteria2/Xray. 
+  - Kernel wireguard.ko (present on all 5 VPSes) uses ~1 MiB RAM, zero userspace CPU, routes only 10.77.0.0/24, and comes up at boot via wg-quick@wg0.
+- Where Tailscale Specifically Clashes With This Repo's Design
+  - Deterministic Firewall & Hysteria2 Port Hopping
+  - Woodpecker CI Docker-to-Mesh Routing: On euleader, Woodpecker spawns ephemeral deploy containers on Docker bridge 172.16.0.0/12 that SSH to workers over 10.77.0.1X. Doing the equivalent cleanly across tailscale0 from non-tailnet Docker bridge containers is noticeably messier.
+  - Guaranteed MTU / MSS Clamping
+  - This repo iptables -t nat -I PREROUTING 1 ... REDIRECT --to-ports 443 for Hysteria2 port hopping (L77–80) — inserted at position 1, exactly where Tailscale wants its divert rule
+  - Tailscale allocates 100.64.0.0/10 addresses from the control plane — you don't write them in git. To preserve this architecture you'd pin IPs via the admin API or ACL, or switch to MagicDNS names 
+- Only reconsider replacing wg0 in the future if: you add home-lab/NATed servers without public IPs, expand to a larger team needing per-user OIDC SSH audit logs, and upgrade euleader to >= 2 GiB RAM.
+
+- 🤔 If it grows to many nodes, roaming operators, or per-service authorization → Tailscale/Headscale wins. Tailscale's actual product is identity and NAT traversal for things with unstable addresses. Beyond ~20 nodes, hand-rendered full-mesh peer stanzas and IP-keyed firewall rules stop scaling.
+
+- 🤔 why does current repo use wireguard instead of tailscale as devops toolchain?
+  - WireGuard isn't really part of the "devops toolchain" here. The toolchain is Ansible + uv + SOPS/age + Docker Compose v2 + Woodpecker. WireGuard is the transport underlay — the private network the toolchain and the production services talk over. 
+  - The problem Tailscale solves doesn't exist here. Tailscale's headline value is NAT traversal, endpoint discovery, and key distribution for roaming/heterogeneous clients. Every node in cluster.yml has a static public IP and a fixed UDP/20000 listener
+  - The IPs must be declarative, and they're load-bearing. wg_ip is an input in git that compose files, Caddy upstreams, and UFW rules all consume. Tailscale allocates addresses from 100.64.0.0/10 via its control plane; you don't statically declare them. You'd end up leaning on MagicDNS names or hardcoding an allocation — and then rewriting every firewall rule that currently says -i wg0 / 10.77.0.x.
+- WireGuard here means you own: key rotation, the full-mesh O(N²) peer stanzas, and no identity layer (access control is IP-based, not ACL-based). That's fine at 5 static nodes and gets worse as N grows. Revisit if any of these become true:
+  - Dev laptops or phones need in — that's precisely NAT traversal + auth + per-device ACLs, i.e. Tailscale's job. Headscale would be the self-hosted-control-plane variant, keeping the no-SaaS property.
+  - A node moves behind NAT or loses its static IP.
+  - Node count grows past ~15–20, where hand-rendered full-mesh config and IP-based firewall rules stop scaling and identity-based policy starts paying off.
+
+- 🤔 wireguard vs tailscale
+- What Tailscale adds
+  - A coordination server that distributes keys and peer info, so you log in with SSO and devices just appear. 
+  - control panel
+  - NAT traversal, so devices behind home routers or CGNAT connect directly, with relay servers (DERP) as a fallback.
+  - Access control policies, MagicDNS names, subnet routers, exit nodes, SSH integration, and more.
+  - Roaming works smoothly as devices change networks.
+
+- On Linux, Tailscale uses wireguard-go — packets are copied kernel→userspace→kernel on every hop
+  - So the cost isn't merely tailscaled's RSS; it's two extra copies and a Go GC on the packet path of every inter-node byte — including every Caddy→worker upstream request and every Postgres query from euworker_1.
+  - Tailscale installs its own ip rule entries on fwmark 0x80000 and tables 52/5230/5250, plus ts-input/ts-forward chains and a nat PREROUTING divert rule. 
+
+- [Multiple homes VPN - Tailscale on each machine VS Router level WireGuard server and clients : r/WireGuard _202608](https://www.reddit.com/r/WireGuard/comments/1vow1ad/multiple_homes_vpn_tailscale_on_each_machine_vs/)
+- Site to site tunnels using WireGuard would be easier to maintain than placing VPN on individual devices. I built a WAN using WireGuard tunnels for my family. We all share stuff amongst each other. I built a full mesh using it.
+
+- If ISP CGNAT or lack of static IPs ever becomes an issue at either location, hosting a lightweight WireGuard instance on a cheap VPS acts as a neutral central hub for both routers (and road-warrior devices) to dial into.
+  - Bottom line: If Tailscale already establishes direct P2P connections, you aren't leaving hardware "idle"—you're avoiding routing bottlenecks. Even for non-Tailscale devices (like printers), you can just use a Tailscale Subnet Router instead of replacing hardware.
+  - The real reason to switch to native WireGuard is data control: With Tailscale, a third party operates the control plane and sees your network metadata. Self-hosting native WireGuard (or using Headscale) keeps 100% of your connection data, keys, and routing strictly under your own control.
+  - Btw: Huge WireGuard fan here—I actually built my own management software for it at islandr-gateway.net to solve this exact hub-and-spoke VPS pattern, so I completely get the urge for fully self-hosted WG
+
+- 
+- 
+- 
+- 
+- 
+
+- [eu永久免费域名 _闲鱼 _202612](https://www.goofish.com/item?spm=a21ybx.search.searchFeedList.1.6dd47b0cnYYqIn&id=1054169611196&categoryId=201451910)
+  - 官网nic.eu.org注册账号并登录激活一下，已有账号的请确保能正常登录
+  - 收到域名后请点击域名检查"Contacts"项是否只有你的用户名，如果有其他人的则点击后面的Remove删除即可
+  - 首页顶部"Two-Factor"可开启二次验证，请保护好账号
+
+- [Eu.org免费域名已经通过了,并转到CloudFlare解析前言 前段时间，看到大家都在推免费的域名Eu.org域名， - 掘金 _202303](https://juejin.cn/post/7216644653125435453)
+
+- 🤔 I have multiple domain names that can be managed in Cloudflare. Is it a good idea to put multiple domain names in one cloudflare account? Or is it a better to put one domain in one cloudflare account? What is the best practice to maintain multiple domain names with Cloudflare in the long term?
+  - For one person or a small team managing their own domains, one Cloudflare account is the better default. Split into separate accounts only when there's a real boundary, such as a different owner, billing party, or risk level.
+  - You get one login, one 2FA setup, and one place to look. Cloudflare's permission model lets you grant access to specific domains, and you can group similar domains so one permission set is reusable.
+  - Plans are per domain, so splitting accounts doesn't save money.
+  - A single Cloudflare user profile can be a member of multiple Cloudflare accounts and switch between them from one login, so splitting accounts does not require juggling separate logins.
+  - Cloudflare's Organizations feature, which manages multiple accounts from one place, is only for Enterprise customers and MSSP/distributor partners. Each extra account means another login, another billing page, and another recovery path.
+  - Eliminate circular login dependencies: Never register your Cloudflare account with an email address hosted on one of the domains inside that same account.
+  - Use zone-scoped API tokens instead of the Global API Key: Never reuse the legacy Global API Key across servers or scripts.
+
+- paypal Link a U.S. bank account
+  - This account needs a little help to link it. Contact us and we can help with that, or you can link a different account.
+
+## 1204
+
+- in llm-hub-lite cluster, when i use some proxies, it sometimes shows ipv6 address,  that is not what i want. for llm-hub-red, please try to use ipv4 as mush as possible and try to avoid ipv6.
+
+- 🤔 i transferred 2 usdt from bybit to krak using plasma chain. but plasma chain requires 2.5 usdt at minimum. so my transfer failed. but this failed transaction does not refund my 2 usdt back to bybit.  exaplain to me what happens and how can i get back my 2 usdt.
+  - Your 2 USDT did not bounce back to Bybit because the transfer succeeded on the Plasma blockchain—it only "failed" inside Krak's deposit system, which does not automatically refund or credit deposits below its 2.5 USDT minimum. 
+  - Under Kraken and Krak's policy, crypto deposits below the minimum are generally permanently lost and cannot be recovered.
+  - Kraken's official guidance says deposits below the minimum will fail and will not be credited. Replies from Krak's support team to other users in the same situation say that deposits below the minimum will not be returned or credited, even if more funds are sent. A related Kraken help page goes further and says such deposits are marked "Failed" and the funds will be permanently lost.
+  - Blockchain transfers can't be reversed, and Bybit has no control over an address that belongs to Krak. So nothing is sent back automatically, and Bybit can't pull it back either. The 2 USDT is sitting in a wallet that Kraken/Krak controls.
+
+- 🤔 in kraken/kraken-pro, i have a balance of 21GBP and 3USDT, but in "Trade" feature, why do i not found the option to sell usdt to get GBP? is there a minimum usdt amount limit?
+  - Yes—there is a minimum limit on Kraken Pro
+  - Kraken Pro (Spot Trade): Yes — 5 USDT minimum. Every spot order with USDT as the base currency (including USDT/GBP) requires at least 5 USDT. Because you only have 3 USDT, Kraken Pro will not let you place a sell order for it.
+
+- 🤔 i have a budget vps to act as email server. how to set Reverse DNS or PTR to implement it?  what is Reverse DNS or PTR ?
+  - A normal DNS record maps a name to an IP, like mail.aichorage.dpdns.org → 203.0.113.10. 
+  - A PTR record does the reverse. It tells DNS which domain name goes with an IP, so a lookup of the IP returns your hostname. 
+  - Receiving mail servers use it to check who is connecting to them. The PTR should map the IP back to your mail hostname, and that hostname's A record should point to the same IP. This forward-and-back match is often called forward-confirmed reverse DNS. Without it, many large providers reject or junk your mail.
+  - Because Cloudflare only controls forward DNS for your domain, you configure your domain records in Cloudflare and set Reverse DNS (PTR) separately with your VPS provider.
+
+## 1203 🔧
+
+```sh
+ssh-keygen -t ed25519 -C "yaoodeveloper@outlook.com" -f ~/.ssh/id_ed25519_yaoodev
+
+sops inventory/group_vars/all/secrets.sops.yml
+```
+
+- 📌 llm-hub-red
+
+Git repo `../llm-hub-lite` currently works well with its 6 vps cluster. It supports to automactically deploy various docker services with woodpecker ci/cd when the repo is git pushed to github. it contains a lot of bash scripts.
+- I want to create a new 5 VPS cluster as separate internal development or testing environment. llm-hub-lite repo might not be used directly and many configurations might be changed. project `llm-hub-red` in current folder might be implemented with improved or better solutions for devops/ci/cd. services should still be automactically deployed on git push. 
+- Not all existing docker services from llm-hub-lite will be reimplemented and deployed at once in new cluster, i might just deploy a few services for testing at first, like aichorouter(new-api), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus), aichor(paseo), status(beszel), gtea(gitea), verge(hysteria2), xray/vless/reality/vision, postgres, redis... unmentioned services like observer(openobserve)/opencloud/filer/restic/librechat... might be considered but should not be implemented for now.
+  - one thing for llm-hub-red that is different from llm-hub-lite is that all 5 nodes in llm-hub-red will deoploy both a hysteria2 service named euvergeX-hy2 and vless/reality/vision service named euvergeX, so every node in llm-hub-red can be a proxy node, just like worker_2/worker_4 node in llm-hub-lite cluster. if all proxies works, please update /Users/yaoo/.config/clash.meta/verge2609.yaml just like the existing Verge2/Verge2-Hy2/Verge4/Verge4-Hy2. for llm-hub-red, it might be like euverge0(euleader)/euverge0-hy2/euverge1(euworker_1)/euverge1-hy2/euverge2(euworker_2)/euverge-hy2/... you might not use this design if you have better ideas. you might design a good architecutre for a cluster that supports these proxies. please try to use ipv4 as mush as possible and try to avoid ipv6.
+- euleader node, 1gb-ram: caddy, euverge0, euverge0-hy2, status(beszel), auther(authelia)
+  - euworker_1 node, 2gb-ram: caddy, euverge1, euverge1-hy2, postgre db
+  - euworker_2 node, 2gb-ram: caddy, euverge2, euverge2-hy2, redis, gtea(gitea)
+  - euworker_3 node, 2gb-ram: caddy, euverge3, euverge3-hy2, aichorouter(new-api, use postgres from euworker_1, redis from euworker_2), cpapi(cliproxyapi), cpamp(CPA-Manager-Plus)
+  - euworker_4 node, 4gb-ram: caddy, euverge4, euverge4-hy2, mail, more services will be deployed later
+- Most services/features in current repo might be implemented in llm-hub-red, but implementation/config/devops might differ. you might design improved or better solutions. Please still try to put as much insensitive code/config/data as possible in git repo(real vps ip should not be published to github). Most services should still use docker. Try your best to make all services restart well for vps restart or crash recovery.  Most services should set a ram cap/ceiling to minimize crash impact. Most services should be flexible and support to toggle enable/disable by config. Most requests should still go to leader node first, then proxying to worker nodes. But orphan services like vless/hysteria2/mail can still exist so that orphan services can be used directly without going to leader. On each vps, caddy might be used as the default entry(prefer caddy to nginx). Healthcheck for most services is a goog practice. backup system might be ignored for now. current single point of failure for leader node is allowed for now.
+- please design a flexible/extensible solution to make it easy to change domains/vps/services. llm-hub-lite repo uses `aichorage.de` as root domain in cloudflare. This new llm-hub-red repo will use `aichorage.dpdns.org` as root domain. please make it configurable/flexible/extensible to change domain and add/replace vps in the future. make your solution modular, extensible, configurable for new vps and new services.
+- Please analyze existing architecture/services/config/code, then make a comprehensive plan to create a new llm-hub-red vps cluster/solution as separate dev/testing/internal environment. 
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - euleader: ssh root@151.242.127.35 , this vps seems need to configure firewalls manually on web app.
+  - euworker_1: ssh root@37.114.48.113
+  - euworker_2: ssh root@185.45.194.24
+  - euworker_3: ssh root@195.170.172.228
+  - euworker_4: ssh root@62.105.222.178
+- you might design a multi-phase implementation to deploy the code if it helps.
+  - some vps has limitations on tcp/udp/firewall/..., you might improve vps config if you want. you might tell me to configure the vps if you want.
+  - you might explain to me how to configure cloudflare first if you want, or you might directly use `cf` cli to configure cloudflare if you want.
+
+- you might improve the devops toolchain if you want. 
+- please try to solve the woodpecker YAMLs pain points from llm-hub-lite.  woodpecker might still be used if you want.
+- Another pain point is the services config/secrets sync and distribution. you might design a good solution for it.
+- please also design good solution for first bootstrap deployment and general code update deployment.
+- I don't have enough understanding for devops tech stack. Is it a good idea to use ansible or tailscale or opentofu or SOPS ? you might refer to the best practice in the industry and design good solutions for llm-hub-red.
+- Please give me some suggestions, then make a comprehensive plan for the new llm-hub-red cluster.
+
+- 🤔 CD Trigger Preference: Between Option 1 (GitHub Actions + Ansible over ephemeral Tailscale — 0 MB RAM and zero public ports on DediRock) and Option 2 (1-file Woodpecker on DediRock Leader only + Ansible over Tailscale — 100% self-hosted deploy keys, zero worker agents), which fits your comfort level better?
+
+- Why Ansible is still worth it
+  - Four VPS from four providers will drift. Different kernels, disk I/O, SSH defaults, and package states. You also said more VPS may be added.
+  - Ansible gives you: One inventory for all four nodes.
+  - Idempotent base setup: users, SSH, UFW, fail2ban, swap, Docker, Tailscale.
+  - One-command rebuild when a budget VPS dies.
+
+- Why Tailscale, and where not to use it
+  - Tailscale solves the worst part of a multi-provider budget cluster: no private network, no stable admin path, and public SSH on every box.
+  - Stable 100.x addresses, ACLs, MagicDNS, optional SSH.
+  - Do not route Hysteria or Reality user traffic through Tailscale. Public users must hit the proxy node directly. Tailscale is for admin, CI, app-to-edge, and monitoring.
+- If a provider gives you LXC/OpenVZ, Docker may fail on overlayfs or iptables. Test early. If overlay2 fails, vfs works but wastes disk and is slow; native binaries (Caddy, Xray, Hysteria are static Go binaries) are a better fallback. Do not build the plan on a container-hostile node.
 
 - introduce naranja vps and its company
-  - self-managed KVM VPS brand hosted in the Netherlands and operated by the Spanish IT and hosting company Naranjatec (NextGenWebs, S.L.).
+  - self-managed KVM VPS brand hosted in the Netherlands and operated by the Spanish IT and hosting company Naranjatec (NextGenWebs, S. L.).
   - Operating Since 2003
   - Network (ASN) AS41608 (RIPE LIR member, registered 2017)
 
@@ -434,8 +761,8 @@ i am looking for more budget vps.
 
 ## 1201
 
-- in safari browser,  the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
-  - GeoSpoof v2.0.12 is installed and active as a Safari web extension, It hooks Date.prototype.getTimezoneOffset() and Temporal.Now.timeZoneId(), which is why every native-looking call still lies. 
+- in safari browser, the chat is at https://www.nodeseek.com/notification#/message?mode=talk&to=72421, i can see the time is `12/1/2026, 6:34:15 AM`, which is not the time on this mac. how to make safari show the right time?
+  - GeoSpoof v2.0.12 is installed and active as a Safari web extension, It hooks Date.prototype.getTimezoneOffset() and Temporal. Now.timeZoneId(), which is why every native-looking call still lies. 
   - Chrome only has Location Guard, which spoofs geolocation but not timezone — hence Chrome shows the correct time.
   - NodeSeek formats those chat timestamps client-side from the message epoch (same message renders differently in two browsers, which proves it), so it faithfully prints whatever timezone the browser claims. Nothing is wrong with your account B or the forum.
   - Because region_scopeMode = "all", this affects every website in Safari, not just NodeSeek — any forum, dashboard, or log viewer will be 16 hours off. That's a useful sanity check: if other sites also look wrong in Safari, it confirms GeoSpoof rather than the site.
@@ -525,7 +852,7 @@ TG 打开对话	https://web.telegram.org/k/#7461859953
 - mail.cock.li is a fully client-side webmail client that talks to the IMAP server directly over WebSockets, with no server-side middleman. For safety, it converts HTML emails to plain text only. The whole client is a single 44 KB HTML file.
   - Cock-mail is alpha. Version 0.0.1 launched on 20 January 2026 as a bare-bones release.
   - The project page confirms there is still no SMTP or filter support. That means you can read mail but can't send from it. To send, you still need a desktop or mobile client over IMAP/SMTP. 
-  - In June 2025 the service dropped Roundcube. Shortly after, a hacker offered stolen Roundcube database tables for sale, covering about 1,023,800 users who had used webmail since 2016, plus about 93,000 contact entries. The admins say passwords, email contents and IP addresses weren't in the leak.
+  - In June 2025 the service dropped Roundcube. Shortly after, a hacker offered stolen Roundcube database tables for sale, covering about 1, 023, 800 users who had used webmail since 2016, plus about 93, 000 contact entries. The admins say passwords, email contents and IP addresses weren't in the leak.
 
 ## 1126
 
@@ -691,7 +1018,7 @@ mineru is just the first parsing engine for my PDF platform, more engines might 
 
 - ☑️ Remaining: footnote editing (feature), textbox editing (product absence), cross-cell browser painting (presentation-level).
   - Footnote story and text box editing do not exist. Both paint; neither has a caret surface. The gate prints that as a product limitation, and the document API itself says live textbox editing is unavailable. Adding fixtures would not create an editor.
-  - A browser selection crossing table cells paints whole cells. Glyph-exact cross-cell painting is proven at projection level (3,754 crossings); the overlay's presentation draws one box per cell. Copy takes the text range while the highlight covers cells.
+  - A browser selection crossing table cells paints whole cells. Glyph-exact cross-cell painting is proven at projection level (3, 754 crossings); the overlay's presentation draws one box per cell. Copy takes the text range while the highlight covers cells.
 
 - Comment anchors on synthetic note/side-story paths fail closed, because readNodePositionAtPath resolves document paths only.
 
@@ -950,7 +1277,7 @@ reboot -f
 - please design a automation code/scripts solution that can be deployed to any vps. The solution should support to install vless+reality+vision by default, a optional gost proxying/forwarding service, and a optional hysteria2 serice. surge should install hysteria2 by default. i have configured surge.aichorage.de in cloudflare to 154.23.xx.xx. after your implementation and deployment, i want surge work well with clashx meta on my mac, the config file is at `~/.config/clash.meta/verge2609.yaml`.
 - every NAT/LXC vps has very limited ram/disk-space, optimize it for minimal resource usage.
 - make the deploy automation scripts flexible to support both debian/ubuntu and alpine, so that the optimized config can be auto select and used for the corresponding linux os.
-- also design a solution to auto restart all services on vps restart, so that all services are usable for restart.
+- also design a solution to auto restart all services on vps restart, so that all services are usable for restart and Crash Recovery.
 - source code for hysteria2 has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/hysteria` for reference if you want.
 - source code for Xray has been cloned at folder `../all-vpn-proxy/Xray-core` for reference if you want.
 - source code for REALITY has been cloned at folder `../all-vpn-proxy/REALITY` for reference if you want.

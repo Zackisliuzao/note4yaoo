@@ -1200,6 +1200,8 @@ what should be done to macth the upstream? explain to me. if it it complicated, 
 
 - research and make a full plan, then implement ilove-pdf to match major features of ilove-bentopdf, or even better than ilove-bentopdf, without licensing issues.
 # code-review 👀
+- review your implementation, analyze related code/config/deployoments, do some testings to recheck , continue to improve, make it correct, robust
+
 - review git changes, make fixes/improvements where needed, then make it ready to push to github.
 
 for project hardoc, 
@@ -1369,7 +1371,7 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
 
 - Without using web search or any external sources, what is your latest knowledge cutoff date?
 # llm-hub-lite/vps 🚧
-- leader: foundational services like woodpecker/beszel/openobserve
+- leader: foundational services like git/auth/woodpecker/beszel/openobserve
 - worker_1: ai like new-api/cpapi/librechat, auther
 - worker_2: large traffic/disk - gitea, minio, searx, drive/filebrowser/opencloud, paperless
 - worker_3: activepieces/flowy, mail
@@ -1379,13 +1381,28 @@ DO NOT edit code in plan mode, you should only edit code after showing me the pl
   - shop: dujiao-next, 
   - email: server-25, clients/providers-aggregator
   - im/forum: zulip
-  - 图床
+  - 图床/image/media
   - office: onlyoffice, Collabora Online
   - devops: gitea(可放敏感信息)
   - cms: odoo, directus
   - media: immich
-  - db: pg, pgvector, mongo, redis, search
+  - db: pg, pgvector, mongo, redis, search, minio/rustfs
   - ocr, parsing, embedding
+
+- ram intensive
+  - nodejs, python, java
+  - caching
+  - search
+  - analytics: logging
+- cpu intensive
+  - concurrency: proxies, gateway
+  - db, serch
+  - analytics: logging
+  - parsing, ocr
+  - media transcoding: video, audio, image
+  - auth: hashing
+  - ci/cd, git ops
+  - gaming
 
 - i have deployed this repo to my 6 vps, leader node deploys beszel-controller/beszel-worker/woodpecker-controller/observer, worker_1 node deploys auther/club/librechat/aichorouter/cpapi/cpamp/cursorapi/aichor1/relaichor1/onoffice, worker_2 node deploys filer/openclouds/paperlex/librechat/wapdf/searx/aichor/relaichor/verge2, worker_3 deploys flowy/verge3, worker_4 deploys wabase/outline/verge4, worker_5 deploys ladocs/verge5.
   - Most requests should go to leader node first, then proxying to follower/worker nodes.
@@ -1561,6 +1578,7 @@ in a multi-nodes high-availability architecture
 - please design a solution to deploy a stalwart service called `mailer` to any follower node user specified. deploy it to worker_3 node by default, just like aichorouter/aichor/flowy. in cloudflare, mail related dns records have been configured .
   - use the docker image  
   - source code for mailer(stalwart) has been cloned at folder `~/Documents/repos/devops/msg-forum-email/stalwart` for reference if you want.
+  - source code for stalwart cli has been cloned at folder `~/Documents/repos/devops/msg-forum-email/stalwart-cli` for reference if you want.
   - optimize mailer to take minimal system resources by default for a single node, for example, use RocksDB, disable External Antivirus (ClamAV), Lower Max Concurrent Connections to 300.
 - ipv4 is enough, ipv6 is not required.
 
@@ -1662,7 +1680,8 @@ in a multi-nodes high-availability architecture
   - you might use the provided docker config or custom docker config with optional CURSOR_API_KEY configured by user manually.
 
 - please design a solution to deploy a outlookEmail service called `pigeon` to any follower node user specified. deploy it to worker_2 node by default, just like aichorouter/cpapi. `pigeon.aichorage.de` has been configured at cloudflare.
-  - source code for pigeon(outlookEmail) has been cloned at folder `~/Documents/repos/ai-ml-llm/all-router-2api/outlookEmail` for reference if you want.  you might use the provided docker config or custom docker config.
+  - pigeon should work well with https://mail.szlottery.eu.org so that it can receive and send emails as mail.szlottery.eu.org. you might use support@szlottery.eu.org for testing, you might also use 837276086@qq.com for testing.
+  - source code for pigeon(outlookEmail) has been cloned at folder `~/Documents/repos/devops/all-saas/outlookEmail` for reference if you want.  you might use the provided docker config or custom docker config.
 
 - observer has been migrated to foundation
   - please design a solution to deploy a openobserve service called `observer` to any follower node user specified.  also deploy it to worker_1 node, just like aichorouter/cpapi. `observer.aichorage.de` has been configured at cloudflare.
@@ -1694,7 +1713,7 @@ in a multi-nodes high-availability architecture
 
 - please design a solution to deploy a hysteria service called `verge2` to any follower node user specified. deploy it to worker_2 node by default. in cloudflare i have configured verge2.aichorage.de to worker_2 node ip .
   - verge2 and verge have the same features and use the same docker image, but they are 2 unrelated services as 2 orphan service without high availability.
-  - source code for verge/verge2(hysteria) has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/hysteria` for reference if you want.
+  - source code for verge/verge2(hysteria2) has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/hysteria` for reference if you want.
   - source code for clashx meta has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/ClashX.Meta` for reference if you want.
   - source code for clashx meta mihomo has been cloned at folder `~/Documents/repos/devops/all-vpn-proxy/mihomo` for reference if you want.
   - source code for ClashMetaForAndroid has been cloned at folder `../all-vpn-proxy/ClashMetaForAndroid` for reference if you want.
@@ -1801,7 +1820,35 @@ in a multi-nodes high-availability architecture
 ## 🐛 issues
 
 - 配置其他域名如 https://datalking.dpdns.org 重定向到 https://wabase.aichorage.de 时，提示 SSL handshake failed
-# verges/raw-ip-vps
+
+- 
+- 
+- 
+- 
+- 
+
+# llm-hub-red
+- you might design a multi-phase implementation to deploy the code if it helps.
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - euleader: ssh root@151.242.127.35
+  - euworker_1: ssh root@37.114.48.113
+  - euworker_2: ssh root@185.45.194.24
+  - euworker_3: ssh root@195.170.172.228
+  - euworker_4: ssh root@62.105.222.178
+# llm-hub-bay 🚧
+- you might design a multi-phase implementation to deploy the code if it helps.
+
+- you might use ssh to login leader/worker nodes and do whatever you want.
+  - bayleader: ssh root@198.46.182.199
+  - bayworker_1: ssh root@198.46.138.157
+  - bayworker_2: ssh root@185.255.113.38
+  - bayworker_3: ssh root@170.205.52.32
+  - bayworker_4: ssh root@198.13.40.240
+  - bayworker_5: ssh root@192.3.245.90
+  - bayworker_6: ssh root@158.51.124.163
+  - bayworker_7: ssh root@
+# surge/raw-ip-vps
 - this repo should be a reproducible apps/consumer-services stack using docker. 
 - for daily deployment, after code changes are pushed to github, changes will be git pulled to vps, then user can run restart scripts to restart services.
 
@@ -1838,8 +1885,14 @@ in a multi-nodes high-availability architecture
 - 
 - 
 
-- this repo is still beta software.
-- legacy/unused code might be refactored or removed. compatibility layer is not required. just using the latest code/logic is ok.
+- this repo is still beta software. legacy/unused code might be refactored or removed. compatibility layer is not required. just using the latest code/logic is ok.
+
+- you might use ssh to login vps nodes and do whatever you want.
+  - surge: ssh root@154.23.172.251
+  - surging: ssh root@surging
+  - surging1: ssh root@surging1
+  - stash1: ssh root@stash1
+  - stash2: ssh root@stash2
 
 ## forwarding/chaining
 

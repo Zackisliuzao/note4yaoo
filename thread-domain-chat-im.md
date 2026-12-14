@@ -450,6 +450,48 @@ ldc 升值有利于广大持有 ldc 的佬友，为什么要强行引入干预�
 
 - ## 
 
+- ## 💡📌 nodeseek酒神: [『更新，NFD2.0』 telegram私聊机器人，创建只需一分钟！替代Livegram Bot _202503](https://www.nodeseek.com/post-286885-1)
+  - Livegram Bot是一个拥有两百万用户的私聊机器人，用于双向消息转发
+  - 但最近鬼迷心窍，开始用Livegram Bot给用户群发广告，几乎所有使用者受到影响
+  - 取消广告需要购买付费套餐，不买的话，你的机器人就变成tg的发广告工具了，着实抽象
+  - 之前我写的项目NFD项目因为完全无服务器化，突然有好多用户开始搭建起来
+
+- [Telegram双向机器人PM Bot: 一分钟拥有自己的私聊机器人！自带人机验证 _202511](https://www.nodeseek.com/post-511144-1)
+  - 近期迫于被广告的轰炸，基于酒神大佬的NFD项目加了人机验证。利用 Cloudflare Workers实现无服务器部署。
+
+- [『NFD3.0』 Telegram私聊机器人 拦截全部垃圾广告 _202512](https://www.nodeseek.com/post-545453-1)
+
+- [SafeRelay - 基于 NFD 3.0 的增强版 Telegram 私聊机器人 _202603](https://www.nodeseek.com/post-636389-1)
+  - https://github.com/qianqi32/SafeRelay
+
+- 
+- 
+- 
+- 
+- 
+- 
+
+- ## [有什么tg双向机器人项目推荐吗，最近想搭建一个 _202606](https://www.nodeseek.com/post-780468-1)
+- 不建议搞，推荐频道私信，自己创建就行。 简单无广，不同用户对话还是分开的
+
+- ## [测评一个可以广告拦截的TG双向机器人@EasyPM_bot _202511](https://www.nodeseek.com/post-508950-1)
+- 不要用这种发token就能用的双向机器人，他有没有保存数据也不知道，再黑点的还可能篡改信息，和有些第三方tg一样改u地址
+
+- ## [【不懂就问】Tg群为什么要弄双向bot？ _202504](https://www.nodeseek.com/post-321561-1)
+
+也是从今年开始着重开始加群加好友，发现好多人主页都写着私信不回联系机器人，不明白什么原因
+
+我记得之前和我好友聊天或者问群友问题都是直接点对点问的，有时候看到主页有人挂着私信不回就会去问机器人，但是感觉问机器人的时候回复就没有直接私聊回复要快
+
+像我这种喜欢逛各种群的比较喜欢和人聊天的有必要搞一个吗
+
+- 你有业务，当客户私聊你咨询的时候，客户不能给你发信息
+所以你需要一个双向机器人用于接收信息
+
+- 因为私聊比较爱死号
+
+- 防止死号，并能保存聊天记录
+
 - ## [关于tg封号和养号，老哥们有什么建议？ _202605](https://www.nodeseek.com/post-731929-1)
 - 什么都不做放一个月
 
@@ -647,175 +689,6 @@ You can purchase various handmade items, jewelry, textiles, and prints from loca
 The PSU Farmers Market takes place every Saturday morning near Portland State University's Park Blocks. It operates seasonally from May to October, selling fresh produce, cheese, meat, jams, bread, and flowers directly from Oregon farms. It is one of the markets that represents Portland's food culture, and local restaurant chefs are known to come here to buy ingredients. There are also many booths selling freshly prepared food, allowing you to enjoy breakfast while shopping.
 
 - If you're planning to shop in Portland, it's worth keeping an eye on seasonal sales events. With a tax-free environment and additional discounts during Black Friday or the holiday season, you can save significantly.
-# discuss-apple-accounts 🍎
-
-- cheaper
-  - 土耳其, 尼日利亚, 埃及, 巴基斯坦
-  - 菲律宾, 印度
-  - 巴西, 日本, 加拿大
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## This Apple Account was created for a different country/region. Go back and select that country/region, or choose a new Apple Account
-- 👷yaoo: 实测需要从 settings > apple account > media & purchases 登录 , 不能直接从 apple store 的app处登录
-
-- ## [欧洲appleid注册问题 - LINUX DO _202601](https://linux.do/t/topic/1494273)
-我想下载欧盟的 bybit app.
-本来去官网注册选择德国，最后 + 86 手机号接验证码，无法通过.
-
-于是换了个骚操作，去德国 apple music 的网站上，注册了一个账号，成功注册.
-
-去 appleid 官网登录，也是要邮箱验证码然后是手机号 +86 的手机号接收验证码后还是无法继续.
-
-再之后我就去手机 appstore 登录，输入完邮箱验证码后，也是登录不上去.
-
-太难了，是必须德国手机号么？还是再有什么其他的骚操作？求教
-
-- 现在开始都得当地手机号了。
-不过印象中虚拟号可以。
-
-- ## [我可以使用巴基斯坦apple store订阅台湾claude吗？ _202610](https://www.nodeseek.com/post-1003391-1)
-  - 用台湾IP注册账户，用巴基斯坦的苹果账号续费，这样可行吗？这样账号算什么区的？
-- 巴基斯坦应该没有礼品卡，小众地方都没有
-  - 开虚拟卡绑Apple或者开电话卡绑Apple还有买苹果礼品卡开美区，低价不太存在了，巴基斯坦埃及水很深，日本可以礼品卡
-
-- 可以，但是苹果要当地卡，sadapay这种都是一年体验卡，不如老老实实充钱，我的评价是
-
-- ## [如何开埃及 巴基斯坦奈飞 _202609](https://www.nodeseek.com/post-941033-1)
-- 当地节点加礼品卡
-
-- 需要当地卡。
-
-- ## [已解决！美区和国区 Apple ID 都无法创建，是 +86 手机号的问题吗？ _202610](https://www.nodeseek.com/post-1003943-1)
-  - 想注册一个新的 Apple ID，选择美区并填写 +86 手机号时，提示： Your account cannot be created at this time.
-  - 后来尝试注册国区账号，也出现同样的问题。这个手机号之前用于注册过另一个 Apple ID。
-  - 打了客服电话 貌似邮箱风控了
-
-- 是你的手机号注册太多账号了，换个手机号就行
-  - 👷yao: 实测是24h内一个手机号注册多个apple账号会提示 our account cannot be created at this time.
-  - 换个手机号就行了， 可以用国内手机号注册日区/美区账号
-
-- 直连现注册国区，再改外区，或者换手机号试试
-
-- 86可以注册美区，我的就是，但是不知道现在的规则，建议问ai
-
-- [If you can’t create an Apple Account or see “your account cannot be created at this time” - Apple Support ](https://support.apple.com/en-us/120636)
-  - If you’re trying to create an Apple Account and see a message that says the email address or phone number is unavailable or can’t be used, then an Apple Account already exists that uses it. Try a different email address or phone number, or reset your password for that account.
-
-- ## [注册Apple ID提示“此时无法创建你的账户”或“your account cannot be created at this time”解决方法 - LINUX DO _202503](https://linux.do/t/topic/465862)
-  - 出现这种情况是 Apple 的风控策略导致的，这时候你可以直接去找苹果客服解决问题。
-开始跟客服 battle，描述你遇到的问题，如：
-hi, i have a problem that i can’t create my apple account, please help me.
-when i enter the verification code, it tell me that your account cannot be created at this time.
-之后他会帮你把你的邮箱加到白名单里，这时候重新注册就可以了。
-
-- 👷20261117: 实测更换为gmail/手机号后， 可以成功注册
-
-- ## [是尼日利亚区的apple id买东西便宜还是土耳其区的。 _202603](https://www.nodeseek.com/post-656927-1)
-- 我尼区三个土区一个印区一个具体看你买什么软件
-
-- 
-
-- ## [无限@icloud.com邮箱 _202607](https://www.nodeseek.com/post-817277-1)
-- 由于注册gpt的邮箱使用域名邮箱容易风控，所以当你有icloud+服务的时候你就有无限邮箱了。
-  - 通过逆向 iCloud Web 接口和 IMAP 邮件协议，实现 Apple iCloud 隐藏邮箱别名的创建、列出和邮件收取功能。
-
-- ## [2026 年使用 邮箱 在 设置 中注册 任意地区 新 Apple ID 保姆级教程，解决注册风控问题 - V2EX _202604](https://www.v2ex.com/t/1207433)
-- 一台 iPhone 或 iPad
-- 注意：注册地区 = 当前装置的系统地区设定，请在注册前先确认装置地区是否正确
-  - 注册期间不要更改装置地区，否则可能导致注册地区与预期不符
-- 前往 设置 → 通用 → 语言与地区 → 地区，语言无需修改，确认地区与你想注册的 Apple ID 地区一致。
-- 使用现有邮箱注册, 输入你的邮箱地址（如 Gmail / Outlook ）
-- 验证手机号码
-
-- 若注册后无法登录 App Store ，检查付款方式是否需要设置为「无」
-
-- 
-- 
-
-- ## [【干货】注册和维护各国Apple ID _202605](https://www.nodeseek.com/post-712121-1)
-一、注册
-注册方法：
-1、先注册国区ID（这里是指你自己所在的国家地区，比如你是卢旺达人，你就注册卢旺达的账号），这个是最便捷的方法，毕竟就算要手机号认证，也方便获取到。
-2、登陆Apple ID官网，把ID地址修改成你要的国家，比如，美国，土耳其，刚果金等，这样，你就得到了一个外区的ID啦。
-3、记得登陆App Store，随便下载一个免费软件，点几个同意协议之后，就算是激活这个ID了，不需要登陆iCloud。
-理论上你可以获取到全球的Apple ID，但有些地方风控严格或者你网络问题，转换地址的时候如果碰到要绑定信息卡等支付方式时，可以先不用管，ID放个一周左右，你再转换试试。
-我个人是分别注册到了美国、日本、瑞士、土耳其、香港等ID，使用上完全没有问题，都是先注册国区再转的。
-小技巧：如果用电脑或手机登陆官网注册不成功，你可以下载Apple Music这个软件，通过这个软件来注册账号，会免掉一些风控问题，更容易注册成功。
-
-充值方法：
-各国的苹果官网，都可以购买电子Gift Card（礼品卡），这个是最安全便捷的，购买后，收到卡密，直接打开App Store，输入密码充值立即到账。缺点就是，起充价格较高，比如美区的10美刀起，国区的貌似是150人民币？
-
-在上一步你购买礼品卡充值之后，你可能会发现，只能支付订阅和购买App，但在App内购时，会弹出错误无法内购。这个是正常的，苹果风控的手段。风控时间大概会在7天-15天不等，建议直接放着不动，保持ID登陆在App Store，不用找客服，也不要每天都是尝试内购，就直接等，等到7天了试一下，不行就10天了试一下，再不行就15天、一个月，一个字，等。
-使用绑定支付方式的，比如PayPal等，也内购不了，这个也是苹果风控，绑定之后，大概48个小时后，就能正常使用了。这里还要考虑一下PayPal自己的风控，比如你PayPal绑了银行卡，可能也是得等几天才能被苹果内购使用。
-多设备切换。在不同设备登陆ID的话，也是不能立即内购的，登陆后大概也是需要48小时后才能内购使用，但购买App和订阅是不会有影响，可以立即支付。
-不需要用专门的节点养号，你平时该怎么用就怎么用。
-
-- 白嫖
-1、是的，白嫖。不想自己注册ID，也不想花钱购买ID，那能不能白嫖到外区ID呢？能的，老铁，能的。网上很多共享的ID，随便找一个，只要能登陆到App Store的就行，切记不要登陆到手机的iCloud。
-2、共享ID如果能正常登陆到App Store，说明这个ID没有被风控，也没有双重认证。那么，骚操作来了，你打开网页Apple ID官网，用这个共享ID登陆看看，能不能正常登陆。能登陆，那很好，登陆后，开启双重认证，然后，输入你的手机号码绑定，OK，这个ID是你的了，重新设置密码和密保就行啦。
-3、共享ID不能正常登陆Apple ID官网怎么办？骚操作来了，你点密码重置，看看会不会弹出密保，如果有密保，看有没有重置密保的地方，反正就是来回点，很有可能也会有弹出的提示，让你升级双重认证，这样，你直接开双重认证，这ID就是你的啦。
-
-- 开启双重认证 如果你进不去原油 那么还是会被取消，一般这种共享ID的项目都有后端在维护 你绑了二验就会被程序自动取消掉，然后号被风控毁号 损人不利己不说 你自己的电话号也有概率被风控无法绑定苹果ID或者注册账号 各位不要乱试
-  - 亲测，不会。
-- 亲测发生过
-
-- 所以apple ID可以不用新注册，只要将已有的apple ID在官网修改国家/地区，就可以将其变为对应的国家ID，就能下载对应国家/地区才能下载的APP？ 有修改次数限制吗？
-  - 不知道有没有修改次数限制，但不建议来回修改切换，说不定会被风控。而且，如果有余额的话，貌似不能切换或者切换后余额清零。
-
-- 风控可以联系苹果客服恢复
-
-- ## [账号，除了美区、土区，还有哪些区值得持有 _202408](https://www.nodeseek.com/post-151409-1)
-- google one 2T最便宜就是土区和埃及，土区399首年/499续费，埃及一样。不过土区和埃及都锁卡了，走apple土区内购599。
-剩下便宜的区域就是印度、菲律宾、乌克兰；记得尼区和奈区比印度贵点。
-另外ytb和one 各区价格不是成正比的。
-
-- 水果的话
-国区 美区 港区 日本 新加坡 英国 爱尔兰
-看需求 这些搞齐基本上够了
-
-- ## [建议提前备几个低价区apple id（内含注册流程） _202605](https://www.nodeseek.com/post-730919-1)
-  - 众所周知，apple id新号会经历风控期，限制内购，找客服解封有概率被直接封号，所以最好的办法还是提前注册好先放着，等到用的时候已经成为老号，目前apple id注册比较简单，不需要对应区ip就能注册，真心建议趁还没关门的时候早点注册。
-
-土耳其：老牌apple低价区，gpt plus、google one、infuse、termuis等
-
-尼日利亚：claude，spotify、netflix、surge等
-
-菲律宾：gpt pro
-
-埃及：gemini
-
-印度：grok
-
-巴基斯坦：netflix
-
-大部分app订阅最低价都在以上6个地区当中产生
-
-- 实测注册一年的老号还是会风控，找客服申诉结果彻底封号
-
-- ## [深度分析各地区App Store 订阅价格 - LINUX DO _202604](https://linux.do/t/topic/1947655)
-  - 土耳其以 1400 条拿下榜首，而且相对美区均值仅 32.9%（深度折扣）——既量大又便宜，典型"货币贬值红利"地区。
-  - 尼日利亚 38.2%、印度 37.0% 并列最凶猛折扣梯队，但印度上榜的 app 总量少（138 个）。
-  - 巴基斯坦、加拿大、韩国 虽然上榜次数也接近千条，但相对美区均值都在 85% 左右——往往是"并列最低价"（多国按同一美元价定价）造成的统计增量，折扣深度有限。
-  - 想省钱，土耳其区（TR）最值得开小号——量最多、折扣最深。其次是尼日利亚（NG）
-
-- [App Store Price - 发现全球 App Store 最低价 ](https://appstoreprice.org/zh)
-
-- 
-
-- ## [App Store 各区 App 订阅价格速查对比在线表格 自动更新 - V2EX _202505](https://global.v2ex.co/t/1132573)
-  - 之前因为付款方式限制的原因，很多应用/服务都需要本地付款方式，导致目前有不少都迁移到了 App Store 内购（ IAP ）的方式，主要在美国、土耳其、印度等区域。用 Google Sheets 建了一个在线的价格动态表格，一方面方便跟踪（因为定价经常会变，汇率一直变，订阅套餐不时也会调整），方便查看（过滤、排序等），协同而且可以自动更新，也方便共享给需要的人。
-  - Apple 不提供能查询 App 内购项目和价格的公开 API ，这里是通过 IMPORTXML 加 XPath 从网页抓取数据。按照 Google 的文档，刷新时间应该是 1 小时
-  - App Store 区域代码按照 ISO 3166 ，区域货币代码按照 ISO 4217 ，通过区域正式英文名查询，数据来自 https://datahub.io/core/country-codes
-  - https://docs.google.com/spreadsheets/d/1G6HGCfYW6CBAQmf6UC0EVBD6l79EyLWcIvNbkTsXEAo/edit?hl=en_US&pli=1&gid=1144211665#gid=1144211665
-
-- 这应用也太少了，能不能把怎么搭建的分享出来，我们自己搭建呢？
-  - 有需要的应用可以列出来我加在这个表里，或者你也可以利用里面的公式另外做个表抓数据。不用搭建什么，所有东西都在 Google Sheets 里面，也都是可以看到的，“重用及增强”和“内部实现”里面也有说明。
 # discuss-google-accounts
 - tips
   - 接码和发短信验证会风控同一手机设备的扫码次数和同一手机号的接码次数，最好准备多个设备和多个号码轮流验证, 多次尝试了还是可能失败
@@ -834,7 +707,39 @@ when i enter the verification code, it tell me that your account cannot be creat
 
 - ## 
 
-- ## 
+- ## 💡📌 [被封了8个谷歌账号，终于弄明白了谷歌的保号焚决！！！ - LINUX DO _202612](https://linux.do/t/topic/3335779)
+前端时间咕咕嘎嘎的羊毛比较短，断断续续注册了几个谷歌账号，但是断断续续都被封了。目前谷歌似乎放松了账号封禁。这几天又注册了新号。
+
+一：注册的新号，只要设备近 7 天没有注册过就行，安卓苹果都不限，7 天内频繁注册，设备会被风控，已注册的新号都会被连坐，甚至同 ip 的账号也会被连坐。我三个设备同 ip 新号同一时间被连坐 6 个账号，救不回来。
+二：新号不管用 youtube 还是 google, 还是 gmail 注册的都行，谷歌系 app 都行，不限制。但是 youtube 和 gmail 是必备的，一个偶尔刷刷视频，保证账号活性，一个接收谷歌邮件。
+三：新号刚注册的时候，不要绑定什么东西，有风控绑了也照封不误。但是一定要进谷歌邮箱，会收到新设备应用设置邮件，这个一定要设置，权重非常高。进邮件按照指示设置就行。
+四：完成了新设备设置，一般风控停用几乎都能救回来，前提是设备没有被谷歌拉黑。
+五：新号两天之内不要做任何事，刷油管保活跃就行。两天后在注册的设备上绑定各种安全性验证，比如两步验证，通行密钥，谷歌验证器，辅助邮箱这些，应绑尽绑。不绑手机号也没事。
+
+六：如果刷油管两天内，啥也没干就被强制登出，然后要验证设备，说明设备被谷歌拉黑了，这个手机或者平板不要再注册了，注册几个死几个，包死的，强制注册就会出现我说的设备和 ip 账号连坐。只能不再注册新号，放着一个礼拜，一个礼拜后还是这样，那就放一个月。理论上谷歌没有永久拉黑，时间够长就会放过设备风控。
+七：各种验证做完之后，还是偶尔刷刷油管，等到满 7 天，这时候就可以在任意设备上进行登录，迁移账号了。一般来说，绑过验证，不瞎搞，各种优惠，反重力啥的都能用。如果没有绑定验证就换设备，很容易风控停用，这时候用注册设备继续刷有关保活跃 7 天，就可以再次绑定验证。
+
+谷歌的逻辑大概就是，完成邮件的设备设置，账号安全性上升，绑定了验证，安全性合格。合格了之后就可以自由的使用。因为很多人机号，都很容易注册，但是没有设备设置和绑定安全性验证，权重很低，随随便便就永久停用。申诉也没用。所以不要让谷歌认为新注册的账号是人机号。
+
+另外，一个手机，每 7 天养好一个谷歌账号。养好之后，可以在任意电脑或者手机上使用，只要注意 ip 就行。一般来说一个手机能登 10 个养好的谷歌账户都没有问题。电脑也是。只要账号权重够高，谷歌不会随便停用。一个手机号大概能绑 3 个谷歌账户，多的账户，不绑手机号也行，绑定辅助邮箱就行，可以在养好的号之间 hu’bang
+
+关于 7 天，不是我乱说的，谷歌的大部分账号管控协议都写明了 7 天冷静期，过了冷静期，账号就自由了。
+
+只有一个小号还好，我被连坐多个账号，申诉回我短时间注册太多，怀疑是机器人，申诉不通过
+
+- 其实不需要 7 天注册一个号，而是注册好号之后养号一周然后绑定各种安全性验证，比如两步验证，通行密钥，谷歌验证器，辅助邮箱这些。我都是隔两三天注册一个号，十几个号都没问题 (10 月份注册的)。上周土区三折撸了好几个号都活着。另外就是 gmmail app + 家宽注册的谷歌号不需要接码
+  - 那我写的比较谨慎，你这样应该也行
+
+- 我觉得最好是买几只 PIXEL 手机登录着，谷歌最相信自己的亲儿子。
+
+- 注册这么多谷歌账号是拿来干嘛
+  - 薅谷歌羊毛，而且我现在账号很多被封了，没得用
+
+- 我有个问题是这样弄的账号一般会在什么时候有学生认证的资格，我新注册了一个账号养了一周点进学生优惠界面还是此优惠不可用
+  - 这个比较迷。你各种验证绑定了没有。都绑定了，可能就是 IP 原因，IP 不限制地区，但是要看纯净度。
+
+- 是不是一定要养号才可以绑辅助邮箱呢和 2fa 这些东西呢，我发现我的小号放了一周左右吧，我上去绑辅助邮箱，他告诉我要验证手机号。我的小号谷歌全部都是三无账号，我是要参考你的方法养几天再去绑吗，然后绑辅助邮箱全部小号绑一个邮箱会出问题吗，还是说分开投资
+  - 出现要验证手机号，应该就是再次被风控，等 7 天之后再绑定，出现这种情况，就是谷歌认出了你的设备，你最好不要换设备，7 天后隔几天绑定一个号的验证。一个个绑，几个小号和主号可以互相绑辅助邮箱，不要只绑定同一个邮箱。还有，不要换设备，也不要频繁换号。
 
 - ## [iPhone注册谷歌账号不需要手机号 - LINUX DO _202611](https://linux.do/t/topic/3193162)
   - 苹果真是无敌了，前前后后 5.6 个号了，都不需要手机号，现在也不需要。用 YouTube 注册完就是日区，用的 GCP 的日本机子，不需要什么家宽什么的
@@ -1519,466 +1424,6 @@ Play 商店地区	• 决定商店应用及定价 • 家庭组判定依据	• 
   - Since you are already logged in on the device you took the screenshot from, go to your Google Account settings and click on the Security tab. Scroll down to 2-Step Verification. Add your new phone number there and verify it. Once the new number is set up for 2-Step Verification, you will be able to remove the old one from that list. Also check the Recovery phone section under the Security tab to make sure your new number is updated there too.
   - After you completely remove the old number from the security and recovery settings, the trash can icon will finally appear on the page in your screenshot so you can delete it for good.
 
-# discuss-email-hosting
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## [问下各位关于25端口的问题 _202610](https://www.nodeseek.com/post-966645-1)
-是不是一般25端口入站vps都是放开的，不会特意屏蔽
-
-但是出站的要求明显更严格
-
-但是25端口出站+rdns组合只有少数vps服务商才会提供
-比如我所知的dartnode
-
-- 绿云全开，但有部分在黑名单列表里。
-
-- 绿云开 25 出站这点确实少见，不过 IP 段在黑名单里等于白开。想自己发信的话建议先用 mxtoolbox 查一下 IP 段的信誉，很多商家的段早被 Spamhaus 列过。真要稳，发信走 SES 或 Resend 的中继，VPS 只收信，比养 IP 省事得多
-
-- ## [[闲聊]现在都有哪家廉价的VPS服务商支持自建邮箱？ _202607](https://www.nodeseek.com/post-839395-1)
-cloudnium（可发，不能收）
-DediRock
-cc
-RN
-CCS
-delux
-netcup
-
-- cloudnium啊~3块多一个月~
-出站 25，是通的
-入站 25，不通
-❓ 实测都能收
-
-- 25端口开的就行，没rdns进垃圾箱的概率会高一些
-
-- ## [有佬知道dedirock支持rDNS _202604](https://www.nodeseek.com/post-687338-1)
-- 支持，但是面板配置不会生效，工单申请
-
-- ## 💡 [DediRock RDNS 要多久啊 _202604](https://www.nodeseek.com/post-703882-1)
-  - 有没有兄弟工单申请了，DediRock 的 RDNS，要多久啊
-  - 通过了
-  - 他们家不需要理由，我工单写的： `请帮我修改xx.xx.xx.xx的rDNS指向，xx.xx.xx.xx to mail.aaa.com` ，你的域名首先要正向解析过去，然后他才会给你添加反向解析。
-
-- 我看了下似乎可以直接添加？
-  - 可以加，但是不生效，要工单加才行。
-
-- 好奇问一问如果做邮件服务器的话，使用mail.xx.xx作为发信域名，是不是也要用mail.xx.xx来做rdns呀？
-  - 是的，至少我用的是iRedMail，是需要rDNS mail. 域名的
-
-- ## [杜甫都开25端口吗 _202512](https://www.nodeseek.com/post-533971-1)
-- 有些商家不给开，有些要发工单开
-
-- ccs的25端口和rdns都是支持的，不过后者要发工单申请
-
-- 怕碰见滥用，滥用会导致单个IP或者整个asn会被拉黑名单，要交钱才给删黑名单，应该是怕这个
-据说4000多人民币
-
-- ## [折腾了一晚上自建邮局，最后还是选择托管 _202602](https://www.nodeseek.com/post-608741-1)
-  - 整了一晚上Stalwart，搭在RN上，mailtest 9.1分，实际只有QQ邮箱能收，gmail进垃圾箱，outlook根本就是拒收，最后还是甲骨文托管邮局了。
-
-- 进垃圾箱其实跟用什么邮局无关
-  - 配置正确是基本条件，IP，域名信誉，邮件内容都有影响
-
-- stalwart为了秀肌肉，实际根本不是给人用的东西。
-见过最烂的文档没有之一。
-如果你有机会，可以试试Mox，配置简单，且遵循RFC标准，目前拿所有支持的测试都是10分。
-
-普通的邮件交流目前投递Gmail和Outlook都没进垃圾箱
-
-- 甲骨文做邮局好弄吗
-  - 免费龟龟里面的，每天200封，每分钟限速10封，够用。
-
-- 之前用阿里企业邮箱，满分，不进垃圾邮件
-
-- 哈哈太真实了，自建邮局就是这样，技术上能跑通但实际送达率是玄学。大厂对小IP的信誉度要求太苛刻了，花时间养IP还不如直接托管省心。
-
-- 已经在mox禁用ipv6了。
-
-我第一次发信测试qq、outlook 进垃圾箱了，查看发信ip、mox的dmarc列表，才知道用了ipv6，spf校验没过~
-
-- 建议还是把v6发信关闭吧 只有坏处没有好处
-
-- 企业邮箱服务是要多点部署，防止单点故障，stalwart支持分布式部署，承载百万甚至千万级别的发件量
-
-stalwart是企业邮箱方案，个人使用确实过于复杂，也不必全部否定
-
-- ## [使用 Stalwart 自托管邮局服务 | Dejavu's Blog _202601](https://blog.dejavu.moe/posts/hosting-mail-and-collaboration-server-with-stalwart/)
-- Rust 编写的高性能邮件与协作服务器，兼顾了极致的运行效率与从个人到企业级的扩展灵活性。
-- 空闲状态下 RAM 占用约 100MB，是资源受限系统的理想选择。
-- 并发处理：系统默认设置为全协议共 8192 个连接，更高并发场景下，也支持多节点负载均衡部署。
-
-- 选择 25 端口开放、支持 rDNS 解析 的云服务提供商，这是自托管邮件服务器的基本门槛。
-  - Netcup 全系产品原生开放 25 端口，无需提交工单申请。若是新购买的 G12 代产品，只需登录 SCP 控制台手动删除默认的防火墙策略即可。
-  - 在 Netcup 客户面板，设置 rDNS 记录
-
-- 本文以 mail.via.moe 作为测试邮件域名，我们将获得类似 helo@mail.via.moe 的邮箱。
-- 在设置服务器的 rDNS 解析之前，先完成域名到服务器 IP 的解析。
-  - 请勿开启任何 CDN 来代理此流量，DNS 记录全球同步需要一些时间，趁着这段解析空档，我们继续下一步。
-
-- Stalwart 遵循「安全即默认」原则，系统内部已集成了针对暴力破解、账户枚举、漏洞扫描及 SYN 泛洪攻击的防护机制。
-- 我们将采用官方推荐的 二进制安装 方式（而非 Docker）。通过官方提供的 Shell 脚本，可以快速完成部署。后续升级只需手动替换单个二进制可执行文件，维护压力极小。
-
-- 在 Cloudflare 控制台 新建一个用户 API 令牌，这将用于 acme.sh 用于 DNS 验证
-
-- 官方文档逻辑混乱，Web Admin 控制台操作反直觉、用户交互体验差、维护和更新困难，我认为它远未达到生产级别的可用水平。
-
-- 👥 
-
-- 现在用的是cloudflare提供的域名邮箱，后面接的是自己的微软邮箱，体验上不错，对外展示是自己的域名，后台可以随意切换实际收信邮箱
-  - 不能发信，只能收信
-
-- ## 🌰 [邮件服务器系列教程 - 香菇肥牛的博客 _2025](https://qing.su/mailservers)
-  - [Stalwart Mail 邮件服务器的单服务器部署 - 香菇肥牛的博客 _202501](https://qing.su/article/stalwart-mail-single-server-nginx.html)
-
-- ## [关于自建邮箱 - LINUX DO _202501](https://linux.do/t/topic/378090/2)
-- 自建容易但是收发信极容易被拉黑的，因为你的域名和 ip 之间只有 mx 解析没有反解。建议还是用第三方吧，量不大的话腾讯企微就可以了
-
-- 个人搭建的话，如果不是很熟悉自建邮箱，比较推荐 mailinabox.email, 这是一个成熟的一体化套件，所有东西都给你装好安排好了，包括备份、文件储存、日历、DNS，等等，很适合新手。
-
-如果想要体验新的功能，这里必须得推荐用 Rust 写的 Stalwart mail, 可以进行极其精细的自定义，而且超级轻量，速度还快。Stalwart 应该是去年以来国外最火的自建邮箱解决方案了。我现在也已经从 mailinabox 搬到 stalwart 了。不过这个东西配置的时候坑特别多，不建议新手用。
-
-普遍意义上的域名邮箱主要有三个部分，1 是 MTA （可以理解为 SMTP 服务器），2 是 MUA （可以理解为 IMAP/POP3 服务器），3 是客户端软件（比如基于本地的 Thunderbird, EM Client, Foxmail，基于网页的 Roundcube, Snappy, SquirrelMail 等等）。
-
-技术层面，除了一些商用闭源软件外，市面上用得多的 MTA 主要是 Postfix 和 Exim, (Mailinabox, Poste, iRedMail 等等用的都是 Postfix)，这是二十多年前 C 语言写的程序，现在还是主流。最近几年发展起来的比较新的 MTA 有用 Java 写的 Apache James 和用 Rust 写的 Stalwart.
-
-市面上用得最多的 MUA 是 Dovecot, 和 Postfix 一样，这也是二十多年前 C 语言写的程序，现在依旧是主流。最近几年发展起来的比较新的 MTA 有用 Java 写的 Apache James 和用 Rust 写的 Stalwart.
-
-客户端软件就有很多了，用得最多的开源网页邮件客户端还得是 Roundcube, 用 PHP 写的。个人更推荐的是轻量的 Snappymail 或者功能更丰富的 SOGo.
-
-- Serv00 个性邮局打造过程（调试详细步骤）
-lark
-自建 找开放 25 端口的小鸡
-买别人的服务 比如 mxroute
-
-- ## [【分享】Mailu&Poste.io自建邮局的比较及避坑指南 _202503](https://www.nodeseek.com/post-296754-1)
-  - 为了充分利用闲置的Vps，用Mailu和Poste.io分别自建了一次邮局，其中也踩了一些坑，特分享一下。
-  - 推荐支持设置rDNS（一般是找提供主机或VPS的厂商设置，部分厂商在控制台也可以自行设置）
-  - 顶级域名（TLD）推荐使用 .com、.net或各国缩写的后缀，不容易被列入不可信的TLD名单中，此项主要影响发出邮件后产生的垃圾邮件评分
-- 推荐使用Cloudflare等比较大型的DNS解析商配置，会比较清楚，Cloudflare还提供了针对Email配置的DMARC Management，帮助你检查DNS的配置情况。
-- Mailu和Poste.io的比较
-Mailu是开源全免费的，Poste.io也是免费使用但部分功能需要专业版解锁
-Mailu支持自动根据Let's Encrypt证书生成TLSA记录，Poste.io需要自行生成，当然TLSA生效的前提是域名需要支持DNSSEC
-两家都支持反病毒和反垃圾邮件的功能，其中反垃圾邮件Mailu支持对收、发的邮件都进行扫描，Poste.io对发的邮件进行扫描是专业版服务，如果你的邮箱不止你一人使用，想避免被滥用发送垃圾邮件可能需要关注
-Mailu支持用户直接注册，Poste.io的免费版本不支持，只能帮助创建用户，用户登录后自行修改密码
-两家都支持管理后台，Poste.io的管理后台颜值更加高一些
-- 一些坑点
-在配置DNS的MX记录的时候，name可以使用@代表你的域名，一些比较正常的解析商如果你输入yourdomain.com在name里也没问题，但一些比较蠢的DNS解析商会帮你解析为 yourdomain.com.yourdomain.com，导致一直解析不对
-如果用Cloudflare做解析，记得与Mail相关的解析记录都不能开代理，包括Mail对应的那条A记录、CNAME记录等
-部分域名解析商的DNSSEC是收费服务，免费版本无法开启
-如果使用的主机或者VPS内存比较少，可以开一下Swap，也是可以跑起来的
-完成后记得用mail-tester之类的工具测试一下发送邮件的得分，如果一切正常应该会得到如下结果
-
-- 补充下：我是用的netcup1o鸡部署的，域名也是用的de的域名，都是没问题的（之前用过top的，会被扣分）
-我自己最后留的是poste.io，主要原因是2个，一个是我一台机器先后部署的不高兴动了，二是poste.io的后台管理端颜值确实高点
-
-- 还有一条重要提醒：1个月以内的新域名不能用来发信，不然直接黑名单。
-
-- 有什么其他便宜稳定主机推荐自建邮局吗？
-  - 主要是需要放开25端口，有放开的一般都可以的，查了下RN、OVH之类的都行
-  - 常见的有nc、rn、cc这些吧
-- 哪个更适合低配置vps
-  - 2个占用都不高的，不开扫病毒就行，我的netcup1o鸡内存占用60%，swap用了300m，cpu更是只有个位数占用
-
-- 最好把邮局和网站分开，因为你网站可以套个CF开小黄云保护源站，但是邮局开不了小黄云，这样会暴露源站ip
-  - 我现在就是网站之类的web服务一台VPS，邮局专门弄了netcup的1o鸡，解析的时候在一个主域名下分开
-
-- 前几天我也在1o上部署了poste.io，用的是nginxproxymanager做的反向代理，需要把.well-known同时挂载给poste.io容器才行，不然smtp这些端口申请不到证书。
-虽然写在博客里了，但是还是贴一下配置吧，需要使用docker volume create well-known先创建卷。
-
-- 测试了下，当https都由nginx反代提供的情况下，poste使用nginx的反代很方便，mailu非常麻烦，webmail那边总是502。
-
-- ## [分享一个，和论坛邮箱类似功能的，来自simplelogin，我也是最近学习到的 _202607](https://www.nodeseek.com/post-805996-1)
-  - 能注册，能push，但是只能10个别名
-  - Proton 家族背书： 2022 年被大名鼎鼎的隐私邮箱巨头 Proton 收购了。现在和 Proton 体系深度整合，稳定性有绝对保障，不用担心小厂跑路。
-  - 100% 开源 + 支持自建 (Self-host)： 它的代码完全开源
-  - 支持自定义域名 (Custom Domains)： 这是高级版最香的功能。你可以绑定自己的域名，开启泛解析（Catch-all），配合它的目录（Directory）功能，实现无限后缀别名。
-  - 支持 PGP 加密： 极客福音。它可以把收到的邮件用你的 PGP 公钥加密后再转发，这样即使是你的主邮箱提供商也看不到邮件的具体内容。
-
-- 论坛有个佬自建了simplelogin，很多人交易都用的 https://app.yuanyou.de/auth/login
-  - 我试过了 他是把创建的别名邮箱收到的邮件转发到你的注册邮箱里 逻辑跟seek.li不一样
-
-- ## 🌰🌰 [教程：使用 mailu 搭建LINUX DO Mail同款域名邮箱服务器 - LINUX DO _202502](https://linux.do/t/topic/453502)
-  - Mailu.io 是著名的基于 Docker 的邮件服务器管理系统，它的前身是著名的 Poste.io 系统。与 Poste 相比，Mailu 的功能更加丰富，在服务器集群部署的环境中也有较好的可拓展性，但资源占用较高，且部署起来没有 Poste 那么直观。相对来说，Poste 更适合小团队，而 Mailu 可以用于较大规模的团队和社区的部署。
-- 本篇教程总共包括下面的几个部分
-搭建开始前的准备
-域名 DNS 的设置（第一部分）
-Reverse DNS 的设置
-生成 Mailu 服务器配置文件
-安装 Mailu
-域名 DNS 的设置（第二部分）
-添加用户与其他域名
-测试邮件收发
-配置 MTA-STS (可选)
-设置 SMTP Relay (可选)
-
-- 用下面的命令判断 25 端口是否被阻断。
-  - 如果收到类似 220 smtp.mail.yahoo.com ESMTP ready 的回复，说明 25 端口正常，可以发信。
-  - 如果超时，且防火墙没有禁止 25 端口，则说明 25 端口被阻断。 示例信息 telnet: Unable to connect to remote host: No route to host
-- 如果您使用第三方 SMTP 中继服务来进行发信（比如 Linux.do 使用了 MXRoute 作为中继），那么 25 端口的开放就不是必须的。
-
-```sh
-
-telnet smtp.aol.com 25
-```
-
-- 给服务器设置一个单独的子域名，作为邮箱服务器的服务器名，这里将假设为 mx.linux.do.
-- 如果您使用 Cloudflare 作为您的 DNS 服务器，请关闭上述 A 记录的 CF Proxy 功能（把解析记录边上的小云朵关掉），否则会导致收不到邮件。
-
-- Reverse DNS (rDNS) 是邮件服务器必不可少的配置。
-- Reverse DNS (rDNS) 的作用是将 IP 地址指定为一个子域名。如果您的发信 IP 地址没有设置 rDNS，发送的邮件将会被很多邮件服务器拒收。
-  - rDNS 需要在您的服务器的主机商处设置。几乎所有的国外主机商都提供了自助设置 rDNS 的服务，您需要在您的服务器后台设置，一般会出现在 "Network" 或者 "IP Address" 等地方。如果您找不到相关的设置，请发工单给主机商，他们会帮你设置好或者告诉你在哪里可以自助设置。
-  - 当然，如果您使用第三方 SMTP 中继服务作为发信节点，那么就不需要给你自己的服务器设置 rDNS 了。
-
-- 之前，我们已经设置好了邮件服务器需要的大部分 DNS，包括 MX, SPF, DMARC 等。搭建好邮件服务器之后，我们还需要根据系统生成的 DKIM 密钥来配置 DKIM 记录。
-  - 进入服务器后台 https://mx.linux.do/ , 点击左侧 Mail Domains，可以看到如下图的域名管理界面。
-  - 生成 DKIM key 记录。您需要添加这条 TXT 记录进您的域名的 DNS，用来 DKIM 签名。注意不要把 DKIM 的内容复制错了，如果复制粘贴出错了，会导致 DKIM 验证失败，导致发送的邮件被拒收。
-如果您需要支持各种客户端的自动配置，也可以按照页面的提示设置好 SRV 记录（不必须）。
-如果您的域名支持 DNSSEC, 那么也可以按照页面提示设置 TLSA 记录（不必须）
-
-- 全部设置完毕后，我们来添加用户。也可以添加其他的域名。
-  - 进入域名管理界面。在 Manage 模块中找到 User, 可以新建邮箱用户
-
-- Mailu.io 支持配置 MTA-STS. 启用 MTA-STS 可以硬性要求发件方往你的邮件服务器发送邮件时使用 TLS 安全链接，这样可以在一定程度上提升邮箱的安全性，防止中间人攻击。
-
-- 
-- 
-
-- ## 🌰 [自建邮局 | Poste.io邮箱服务搭建教程 _202308](https://www.nodeseek.com/post-20417-1)
-- [Poste.io邮箱服务器搭建教程 _202410](https://www.nodeseek.com/post-169958-1)
-  - 无ptr/rdns
-
-- [【教程】使用Docker快速搭建邮件服务器 _202501](https://www.nodeseek.com/post-253926-1)
-
-- ## [想自建邮件 有哪家服务商能帮助配ptr吗 _202606](https://www.nodeseek.com/post-767798-1)
-- ccs独立服务器，日本樱花，德国netcup这三家能做ptr
-
-- aws ec2 可以prt
-
-- ## [迷上了自建邮局，请问服务器选哪个好？ _202609](https://www.nodeseek.com/post-919365-1)
-  - 要求开25端口
-- DediRock(CCS系) 或者 NetCup 或者 正价瓦工 或者 EuGameHost的 UK
-
-- 自建推荐加1或2个备用邮局服务器 这样主mx炸了也不会丢件
-
-- 我用的cloud mail，直接CF works+resend，收发信都没问题
-  - 没办法imap smtp
-
-- cloudnium的服务器默认开25端口而且控制台就能设置反向dns，我搭了3个stalwart
-
-- RN的都可以开25端口，支持工单改PTR解析
-你觉得哪款便宜配置够就用哪款
-
-- ## [最近已经把邮箱全迁到自建邮箱了 _202406](https://www.nodeseek.com/post-125892-1)
-- 第一是，总会在后期想换更好的域名，就会变更邮箱，巨麻烦。
-第二是，有时候你从未想过出售或者放弃，但是人就是很奇怪，想把这个域名扔掉，但是你发现很多地方绑定的这个邮箱，你会记不住，最后发现登录不上去某个站，损失惨重。
-第三是，域名邮箱和专业的邮箱服务、功能、各方面差距实在是太大了，折腾来折腾去，我最后还不如用专业的邮箱服务。
-所以最后又全都折腾回去了，现在我的域名邮箱仅仅用来收些特殊的邮件。
-
-- 去年我和你做了一样的事，把所有邮箱全部变成自建，然鹅，上个月把所有域名邮箱全部改回了outlook。。。。这给我累的。
-
-- 域名邮箱我都用来注册各种盗版网站
-
-- rn, ccs, naranja都不限制（我印象）
-
-- 對公用域名郵箱，對私用 outlook or Gmail
-
-- qq上面最多能添加3个邮箱
-# discuss-email-vendors
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## [cock.li 邮箱注册 2025 版 _202504](https://www.nodeseek.com/post-306529-1)
-cock.li 现在又恢复了，也改版了，所以再发一帖
-
-这个邮箱的优点
-容易注册
-匿名
-允许多账号
-不乱封账号
-
-缺点：发信容易进垃圾箱，甚至直接被拒收
-
-其他：可以修改密码，但无法找回或重置密码，忘记了密码就再也登录不了邮箱了，也没有二步验证、辅助邮箱、辅助手机这些，密码就是你唯一的登录手段
-无法找回或重置密码，所以要记住你的密码，忘记了就登不了邮箱了，找谁也没用
-
-注册
-填邮箱前缀，选一个后缀，输入密码2次，填写验证码，勾选同意 ToS 和隐私政策，点击 Register 按钮
-只要邮箱符合要求没被注册，密码符合要求且2次都相同，验证码正确，就注册成功了
-注册成功后，邮箱只能收信，发信需要到 https://cock.li/unblock.php 进行解锁
-在解锁页面，首先是勾选红框的那个框，这样在挖矿完成后就自动提交，不需要手动去点击下面的提交解锁按钮了
-
-收信别名
-邮箱的别名和之前一样，在你的前缀后加一个点再加上任意合法字符就行，比如说
-以下都是 都是 moonay@cock.li 的别名
-moonay.mail@cock.li
-moonay.nodeseek@cock.li
-moonay.mail+nodeseek@cock.li
-别名只是用来收信的，发信还是默认你自己的邮箱
-
-删除账号
-在这个页面提交删号申请 https://cock.li/delete.php
-注册不足30天的账号会在满30天后才被删除，删除后的邮箱应该不会被再次注册，我没删除过所以不清楚
-
-活了，甚至多了个后缀可以注册
-
-- 随时倒闭，居然还有人推，非蠢即坏
-
-- 活了吗？之前一只提示捐款警告之类好像要死掉样子
-# discuss-email
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## 
-
-- ## [Tuta邮箱感觉比proton还坑啊！ _202402](https://www.nodeseek.com/post-67981-1)
-  - 刚想注册个这个Tuta(Tutanota)邮箱，发现这货6个月不登陆就删号，注册的时候还得勾选只有一个免费账号和不能用于商业用途的选项。
-
-- 所以我收机碰到稀奇古怪的邮箱我都不收
-
-- 这玩意主打隐私，不适合日常使用
-另外proton之前泄露过用户ip，算有前科不太敢用
-
-- 
-
-- ## [我的Google邮箱有点多，辅助邮箱填相同有影响吗 _202501](https://www.nodeseek.com/post-246558-1)
-  - Google邮箱添加辅助邮箱，能不能都填一个，或者两三个邮箱填相同的，有没有影响啊？
-
-- 我五六十个gmail 大部分填一样的 没啥大问题 不过最好还是做下区别
-
-- 我outlook也害怕填相同的出问题，所以都填了不同的，不过可能只是自我安慰，毕竟经常用同一个IP和浏览器登录，就看微软啥时候心情不好开杀了
-
-- 几十个邮箱 辅助邮箱都填的qq邮箱 最近QQ邮箱老给我弹xxx谷歌邮箱两年没登录让我登录 我现在用的也不是之前的设备和IP了 搞得之前的一堆账号也很难登上去
-
-- Outlook 可以添加邮箱别名。我是一个 GMail 对应一个别名。除非两家的数据串到一起，否则应该很难查出来吧。
-
-- ## 💡 [How to ACTUALLY mark all of your emails as read in your inbox (2025) : r/GMail _202507](https://www.reddit.com/r/GMail/comments/1m78zti/how_to_actually_mark_all_of_your_emails_as_read/)
-- I went down this rabbit hole and could not for the life of me figure out how to mark all my emails as read. I'm sure you guys have followed the most commons steps:
-
-1. Go to your google inbox
-
-2. is:unread in the search bar to populate all of the unread emails
-
-3. hit the check mark in the top left above the first email and a message "select all conversations that match this etc" will pop up
-
-BUT wait - it doesn't pop up, no matter how long you wait.
-
-4. This is the secret, key step. In the top right of your inbox, you will see your email sorted by "Most Relevant". You can only mark all of your emails as unread if the emails are sorted by "Most Recent".
-
-Once you make this switch and follow the above steps, it WILL work. 
-
-- This method works in the iOS app:
-
-To mark all emails as read in the Gmail app, open your inbox, tap and hold the first unread email to select it, then tap the "Select all" checkbox that appears at the top to select visible messages, and finally tap the open envelope icon (Mark as Read) at the top right. For a very large number of emails, you might need to scroll and tap "Select all" multiple times, or use the desktop version for easier bulk actions, as the mobile app handles them in batches.
-
-- iOS only allows me to select 30 emails when I have several thousand
-
-- ## [求gmail邮箱账户的购买渠道 - LINUX DO _202609](https://linux.do/t/topic/2857425)
-  - 最近公司想买一批 gpt 账号，找好了代充但是要我们自备邮箱，听说 gmail 耐用一些，想问问佬友们哪里可以买得到靠谱的 gmail 邮箱账户？自己创还要养有点麻烦，暂时不考虑
-- 代充是怎么个代法？
-  - 给session
-
-- 不要买新号 现在老号很多存量的 直接买老号 我说的就是老号的价格 10 块到 20 块左右
-
-老号它的风控没那么严 不用验证手机号了
-
-- 可以开通 google workspace，一个账号可以生成 30 个邮箱地址。收费版比较稳定。
-
-- mail.com 只有注册比较吃 ip（更建议直接买邮箱然后换密码） 其他的风控什么的都还好 并且 mail.com 自动化更容易
-  - proton 的话也挺稳的 但是 proton 接码自动化没做好的话容易导致邮箱被封 邮箱风控相对高一点
-  - 我目前卖的成品号量大的也都是走 mail.com 的
-
-- 买的 gmail, 买后不要立刻修改密码 只修改 2fa, 并绑定手机和辅助邮箱，过一周后修改密码 基本不会出现 2 验，或者也有些邮箱申请的时候就没绑定手机，二验也只是输入辅助邮箱名称 不影响 我年前买的 当时 2-8 块左右 有学生认证的贵一些 现在倒无所谓了 我看还有 10 块一下的 不过我没买过 不知道质量怎么样
-
-- 之前也买过 10 来个，都正常，然后突然有一天开始陆陆续续挂了 4 个，其中三个在同一天挂，IP 与其他存活至今的完全一致，有关指纹也正常，全都是曾经有过异地设备并已经剔除和挂失的即有关绑定全部换新并且还闲得没事去油管搜索播放过 
-
-- ## [gmail邮箱购买经验求指导建议 _202607](https://www.nodeseek.com/post-808947-1)
-  - 昨天买了一个 Gmail 邮箱，然后上去一顿操作，然后被封了。上去我就改了密码，然后修改了辅助邮箱，添加了 RFA 验证。这一顿操作猛如虎，然后直接挂了。
-
-- 新号改了环境上去不要改敏感信息 一周后再改
-
-- 重要警告（必读）
-禁止立刻修改密码！ 登录后请勿立即更改密码，否则极易触发风控导致封号。因登录后立刻改密导致的封号，不提供任何售后！
-
-请勿频繁切换登录！ 不要频繁登入登出，建议在固定设备上保持登录。
-
-养号期（7-30天）： 建议始终使用固定且纯净的IP（推荐美国IP）登录使用，稳定使用 7-30 天后再进行修改密码、绑定手机等敏感操作。
-
-- 购买后先不要着急改这些信息，先去设备里面看，如果设备里面显示有三星手机登录的痕迹，很遗憾，百分之99这个号是号商使用模拟器接码注册的，哪怕你绑定自己的手机，后续风控了也要求验证原始手机，号直接废了，需要等几个月有概率让你重新绑定手机。
-
-- ## Proton ["Account is no longer available due to inactivity" : r/ProtonMail _202411](https://www.reddit.com/r/ProtonMail/comments/1gl35ek/account_is_no_longer_available_due_to_inactivity/)
-
-- [Inactive accounts | Proton  ](https://proton.me/support/inactive-accounts)
-  - If you’re on a Proton Free plan, your account must stay active to avoid deletion. To keep your account active, sign in to Proton and use one of our services at least once a year.
-
-- ["Account is no longer available due to inactivity" even though I opened my account before this policy change took place : r/ProtonMail _202411](https://www.reddit.com/r/ProtonMail/comments/1gtefcg/account_is_no_longer_available_due_to_inactivity/)
-- Multiple people complaining about their emails gets deleted 2 years before April 9, 2026 is the problem.
-
-- I had the same thing happen. I created another account, and used it to contact them about the original account, providing the details. After a few back and forth emails they restored the original account.
-
-- ## [How can i use more than 10 gmail at a browser? : r/GMail _202512](https://www.reddit.com/r/GMail/comments/1pd5niu/how_can_i_use_more_than_10_gmail_at_a_browser/)
-- With chrome, you can set up different profiles - one for each google account. I often have 5 or 6 chrome sessions open with each logged into a different account. I flip to the chrome session of interest to do something, and then flip to another.
-
-- [Maximum Number of Accounts : r/google _202502](https://www.reddit.com/r/google/comments/1izo9mi/maximum_number_of_accounts/)
-  - Is there any way to add more than 10 accounts to a single Google profile? I work for an agency and have 15 clients but can only have 10 accounts on my profile at a time.
-- Setup profiles in your browser for each client to help prevent data leakage.
-  - I have a dozen or so Google accounts, so far, each with their own Chrome browser profile. I also have each one remember the tabs I had open on them, and set to send my main email notifications if the account is at risk of deletion due to inactivity. Also have 2FA on each.
-
-- ## [How many gmails can be opened under one number? - Google Account Community _202502](https://support.google.com/accounts/thread/324205080/how-many-gmails-can-be-opened-under-one-number?hl=en)
-- You can create up to four Gmail accounts using the same phone number for verification. Opening a second Gmail account for work purposes is both possible and safe. Having multiple Gmail accounts is common and can help separate personal and professional communications.
-  - While Google allows you to create as many Gmail accounts as you want, the limit of four accounts per phone number is a security measure to prevent spam and abuse. If you need more than four accounts, you'll need to use a different phone number for verification. Using multiple Gmail accounts is safe as long as you follow good security practices like using strong, unique passwords for each account. Having a separate work account can actually improve your overall email security and organization.
-
-- ## 💡 [How many Google email accounts can I have? : r/GMail _202601](https://www.reddit.com/r/GMail/comments/1qc58lb/how_many_google_email_accounts_can_i_have/)
-- You can use multiple addresses with a single account using plus addresses. If you have joesmith@gmail.com, you can give addresses to multiple sites as joesmith+site1@gmail.com, joesmith+site2@gmail.com, etc.
-  - The last time I checked, Google didn't have any hard limit on the number of accounts you have, but it does seem to have a hard limit of how many accounts you can set up with a given phone number. That limit is 4.
-- There is no limit off Google accounts but if you use it for free storage then Google can disabled your account but if you do not use to store photos on the account there can not be anything wrong. i have 13 Google accounts and have on 2 accounts Google One paid. but beware doent use your free account for "Free" storage because Google then will disabled your.
-
-- ## [outlook邮箱注册分享 - LINUX DO _202604](https://linux.do/t/topic/1996756)
-  - 纯手工注册，仅仅测试玩玩，
-  - 环境：win11、outlook客户端、日本节点
-  - 一口气连续注册好几个都成功了，信息都随机填写，关注下机器人验证那边，步骤如下：
-  - 纯手工注册，一般可以连续成功8个左右，出现异常，就换个节点
-
-- 谢谢佬友分享！之前用网页端注册无论怎么换节点、用指纹浏览器、开无痕模式都经常被机器人验证卡住，改用outlook客户端注册之后非常丝滑，不换节点也可以连续注册多个邮箱。
-  - 再补充一点踩坑经历：clash网络设置使用系统代理时，outlook客户端注册弹窗会报错0x80190001。需要把clash网络设置改成虚拟网卡模式（TUN模式），代理模式改成全局。
-
-- com注册简单，主要想注册几个别的国家后缀的，一直没成功
-  - 注册outlook时账户信息的国家填你要注册的邮箱后缀的国家，然后在outlook设置里添加邮箱别名，就可以选择国家后缀的邮箱。
-  - 比如你想注册@outlook.sg后缀的邮箱，那么注册outlook时国家选新加坡。注册完成后，打开以下页面添加邮箱别名，后缀可以选择outlook.sg。https://account.live.com/names/manage
-
-- 嗯嗯，一个节点过段时间也可以注册多个，反正邮箱肯定够用的；另外cloudmail+indevs.in域名邮箱也可以注册好多账号
-
-- [outlook为什么注册门槛这么低？ - LINUX DO _202603](https://linux.do/t/topic/1761522/15)
-  - 因为微软强制win11 oobe注册这个，想想如果打开新买的电脑然后注册不上进不了系统
-
-- [现在outlook.hotmail注册对于我来说真的太难了。那个人机验证按麻了都不行 - LINUX DO _202604](https://linux.do/t/topic/2081470/2)
-- 下载APP啊，用app注册，最慢3分钟都能注册一个出来了
-
-- 别折腾了 几分钱一个的东西 甚至还能用支付宝红包，直接买你会快乐很多
-- 3分钱一个的东西这么自己干什么呢，随便到处买的呀
-- 以前是三分，但是后来大家都用这个来注册oai以后，涨价了好多倍了 
-
-- 别走代理，用指纹浏览器，每个窗口只注册一个号，从来没弹过人机验证
 # discuss-zulip/mattermost
 - ## 
 
